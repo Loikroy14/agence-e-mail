@@ -111,6 +111,10 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 .bande ul { list-style: none; margin: 0; padding: 26px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; font-size: .9rem; color: rgba(255,255,255,.75); }
 .bande li { display: flex; align-items: center; gap: 9px; }
 .bande li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-vif); }
+.bande li.bande-badge::before { display: none; }
+.bande-badge a { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 600; text-decoration: none; }
+.bande-badge img { height: 20px; width: auto; }
+.tb-exemple { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 999px; background: var(--menthe); color: var(--accent); font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
 
 /* Chiffres */
 .chiffres { padding: 0; border-bottom: 1px solid var(--ligne); }
@@ -287,3 +291,19 @@ a.badge:hover { border-color: var(--accent); }
   .tb-stats b { font-size: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bouton { transition: none; } }
+
+/* Bouton d'en-tête : texte complet, version courte sur petit écran */
+.entete .lien-appel { white-space: nowrap; }
+.cta-court { display: none; }
+@media (max-width: 560px) {
+  .cta-long { display: none; }
+  .cta-court { display: inline; }
+}
+
+/* Fondateur visible près du bouton d'audit et dans la citation */
+.fondateur-cta { display: flex; align-items: center; gap: 12px; margin-top: 18px; font-size: .9rem; color: rgba(255,255,255,.7); max-width: 460px; }
+.fondateur-cta b { color: #fff; font-weight: 600; }
+.fondateur-cta img, .fondateur .signature img { border-radius: 50%; object-fit: cover; flex: none; }
+.fondateur-cta img { width: 48px; height: 48px; box-shadow: 0 0 0 2px var(--accent-vif); }
+.fondateur .signature { display: flex; align-items: center; gap: 14px; }
+.fondateur .signature img { width: 56px; height: 56px; }
