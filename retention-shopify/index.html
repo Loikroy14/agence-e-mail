@@ -140,7 +140,7 @@
       <h2>Voyons combien de vos clients reviennent.</h2>
       <p class="mene">Réservez 15 minutes. Avant l'appel, on fait le parcours d'un client dans votre boutique et on vous envoie ce qu'on a vu dans une vidéo de 3 minutes.</p>
       <a class="bouton" href="#reserver">Demander mon audit gratuit</a>
-      <span class="sous-bouton">Vous choisissez le moment dans notre agenda. Sans engagement.</span>
+      <span class="sous-bouton">Six questions, une minute, puis vous choisissez le moment dans notre agenda. Sans engagement.</span>
     </div>
   </section>
 
@@ -182,10 +182,10 @@
 
 <script>
   // Lien de réservation : le même que sur l'accueil.
-  const RESERVATION = "https://cal.com/revendo/entrevue";
+  const RESERVATION = "/demande/";
   if (RESERVATION) {
     document.querySelectorAll('a[href="#reserver"]').forEach(a => {
-      a.href = RESERVATION; a.target = "_blank"; a.rel = "noopener";
+      a.href = RESERVATION;
     });
   }
 </script>

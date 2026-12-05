@@ -468,7 +468,7 @@
       <h2>Let's see how many of your customers come back.</h2>
       <p class="mene">Book 15 minutes. Before the call, we go through your store as a customer and send you what we saw in a 3-minute video.</p>
       <a class="bouton" href="#book">Request my free audit</a>
-      <span class="sous-bouton">Pick a time in our calendar. No commitment.</span>
+      <span class="sous-bouton">Six questions, one minute, then pick a time in our calendar. No commitment.</span>
     </div>
   </section>
 
@@ -501,11 +501,11 @@
 </footer>
 
 <script>
-  // Booking link: one place to fill in.
-  const BOOKING = "https://cal.com/revendo/entrevue";
+  // Audit buttons lead to the qualification form, which then leads to Cal.com.
+  const BOOKING = "/en/request/";
   if (BOOKING) {
     document.querySelectorAll('a[href="#book"]').forEach(a => {
-      a.href = BOOKING; a.target = "_blank"; a.rel = "noopener";
+      a.href = BOOKING;
     });
   }
 </script>

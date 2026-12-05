@@ -371,3 +371,28 @@ section.prose-section { padding: 80px 0; }
 @media (min-width: 761px) { .tb-stats b { font-size: 1.3rem; } }
 .page-tete .badges { margin-top: 22px; }
 @media (min-width: 1000px) { .bande ul { gap: 14px 18px; } }
+
+/* Formulaire de qualification (/demande/, /en/request/) */
+.formulaire { display: grid; gap: 30px; margin-top: 8px; }
+.formulaire[hidden], .resultat[hidden] { display: none; }
+.formulaire fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 10px; }
+.formulaire legend, .formulaire label.titre-champ { font-weight: 600; margin-bottom: 4px; padding: 0; }
+.formulaire .aide { color: var(--doux); font-size: .92rem; margin: -6px 0 2px; }
+.formulaire .deux { display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }
+@media (max-width: 640px) { .formulaire .deux { grid-template-columns: 1fr; } }
+.formulaire .champ { display: grid; gap: 6px; }
+.formulaire input[type="text"], .formulaire input[type="email"] {
+  font: inherit; color: var(--vert); padding: 13px 15px; border: 1px solid var(--ligne); border-radius: 10px; background: #fff; width: 100%;
+}
+.formulaire input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.formulaire .choix { display: grid; gap: 8px; }
+.formulaire .choix label { display: flex; gap: 12px; align-items: flex-start; padding: 12px 15px; border: 1px solid var(--ligne); border-radius: 10px; cursor: pointer; line-height: 1.4; }
+.formulaire .choix label:hover { border-color: var(--accent); }
+.formulaire .choix input { margin: 3px 0 0; accent-color: var(--accent); flex: none; }
+.formulaire .choix label:has(input:checked) { border-color: var(--accent); background: var(--menthe); }
+.formulaire .piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.formulaire button.bouton { border: 0; cursor: pointer; font: inherit; font-weight: 600; justify-self: start; }
+.formulaire .note { color: var(--doux); font-size: .9rem; margin: 0; }
+.resultat { outline: none; }
+.prose .resultat .bouton { margin: 8px 0 14px; color: #fff; font-weight: 600; }
+.resultat .note { color: var(--doux); font-size: .92rem; }

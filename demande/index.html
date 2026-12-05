@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demander mon audit gratuit | Revendo</title>
+  <meta name="description" content="Quelques questions sur votre boutique Shopify, une minute, et vous savez tout de suite si Revendo peut vous aider.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://revendo.ca/demande/">
+  <link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/demande/">
+  <link rel="alternate" hreflang="en-CA" href="https://revendo.ca/en/request/">
+  <meta name="theme-color" content="#0E1C17">
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css?v=26">
+</head>
+<body>
+
+<header class="entete sur-sombre">
+  <div class="conteneur">
+    <a class="logo" href="/"><img src="/assets/img/revendo-logo-creme.svg" alt="Revendo" width="110" height="28"></a>
+    <nav aria-label="Navigation principale">
+      <a href="/agence-klaviyo-quebec/">Agence Klaviyo</a>
+      <a href="/automatisations-klaviyo/">Automatisations</a>
+      <a href="/retention-shopify/">Rétention Shopify</a>
+      <a href="/#methode">Méthode</a>
+    </nav>
+    <a class="langue" href="/en/request/" hreflang="en-CA" lang="en">English</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-tete sombre">
+    <div class="conteneur">
+      <nav class="fil" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span aria-hidden="true">›</span><span aria-current="page">Demander mon audit</span></nav>
+      <p class="etiquette">Audit gratuit · 1 minute</p>
+      <h1>Votre boutique, <em>en six questions.</em></h1>
+      <p class="mene">On accompagne un nombre limité de marques. Répondez à ces quelques questions : vous saurez tout de suite si on peut vous aider, et si oui, vous choisissez votre moment dans l'agenda de Loïk.</p>
+    </div>
+  </section>
+
+  <section class="prose-section">
+    <div class="conteneur prose">
+
+      <form id="demande" class="formulaire" data-cal="https://cal.com/revendo/entrevue">
+        <div class="deux">
+          <div class="champ">
+            <label class="titre-champ" for="prenom">Votre prénom</label>
+            <input type="text" id="prenom" name="prenom" autocomplete="given-name" required maxlength="80">
+          </div>
+          <div class="champ">
+            <label class="titre-champ" for="courriel">Votre courriel</label>
+            <input type="email" id="courriel" name="courriel" autocomplete="email" required maxlength="200">
+          </div>
+        </div>
+
+        <div class="champ">
+          <label class="titre-champ" for="boutique">L'adresse de votre boutique</label>
+          <input type="text" id="boutique" name="boutique" inputmode="url" autocomplete="url" placeholder="maboutique.com" required maxlength="300">
+        </div>
+
+        <fieldset>
+          <legend>Combien vend votre boutique par mois, environ ?</legend>
+          <p class="aide">Une tranche suffit. Cette réponse reste entre nous.</p>
+          <div class="choix">
+            <label><input type="radio" name="ventes" value="moins-5k" required> Moins de 5 000 $</label>
+            <label><input type="radio" name="ventes" value="5k-20k"> De 5 000 $ à 20 000 $</label>
+            <label><input type="radio" name="ventes" value="20k-100k"> De 20 000 $ à 100 000 $</label>
+            <label><input type="radio" name="ventes" value="100k-plus"> Plus de 100 000 $</label>
+            <label><input type="radio" name="ventes" value="ne-pas-dire"> Je préfère ne pas le dire</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Vos clients rachètent-ils vos produits ?</legend>
+          <div class="choix">
+            <label><input type="radio" name="rachat" value="oui" required> Oui, ils les finissent ou les usent, puis en reprennent</label>
+            <label><input type="radio" name="rachat" value="en-partie"> En partie : certains produits se rachètent, d'autres non</label>
+            <label><input type="radio" name="rachat" value="unique"> Non, ce sont surtout des achats uniques (meubles, électronique…)</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Quel outil utilisez-vous pour vos courriels ?</legend>
+          <div class="choix">
+            <label><input type="radio" name="outil" value="klaviyo" required> Klaviyo</label>
+            <label><input type="radio" name="outil" value="autre"> Un autre outil (Shopify Email, Mailchimp, Omnisend…)</label>
+            <label><input type="radio" name="outil" value="aucun"> Rien pour l'instant</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Qu'aimeriez-vous d'abord ?</legend>
+          <div class="choix">
+            <label><input type="radio" name="objectif" value="faire-revenir" required> Que mes clients reviennent plus souvent</label>
+            <label><input type="radio" name="objectif" value="automatisations"> Mettre en place ou réparer mes automatisations</label>
+            <label><input type="radio" name="objectif" value="deleguer"> Confier mes courriels et SMS à une équipe</label>
+            <label><input type="radio" name="objectif" value="voir-ce-qui-manque"> Savoir ce qui manque, avant de décider quoi que ce soit</label>
+          </div>
+        </fieldset>
+
+        <div class="piege" aria-hidden="true">
+          <label for="site_web">Ne pas remplir</label>
+          <input type="text" id="site_web" name="site_web" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="bouton">Voir si on peut travailler ensemble</button>
+        <p class="note">Vos réponses servent seulement à préparer votre audit. Voir notre <a href="/confidentialite/">politique de confidentialité</a>.</p>
+      </form>
+
+      <div class="resultat" id="res-oui" tabindex="-1" hidden>
+        <p class="etiquette">Bonne nouvelle</p>
+        <h2>Votre boutique correspond à ce qu'on fait, <span data-prenom></span>.</h2>
+        <p>Choisissez maintenant 15 minutes dans l'agenda de Loïk. Avant l'appel, on fait le parcours d'un client dans votre boutique et on vous envoie ce qu'on a vu dans une vidéo de 3 minutes.</p>
+        <a class="bouton" id="lien-cal" href="https://cal.com/revendo/entrevue">Choisir mon moment</a>
+        <p class="note">On vous amène à l'agenda dans quelques secondes. Sans engagement.</p>
+      </div>
+
+      <div class="resultat" id="res-ventes" tabindex="-1" hidden>
+        <p class="etiquette">Merci, <span data-prenom></span></p>
+        <h2>Pour l'instant, on n'est pas la bonne équipe pour vous.</h2>
+        <p>On travaille avec des boutiques qui font déjà 5 000 $ de ventes par mois ou plus. En dessous, chaque dollar rapporte plus en allant chercher de nouveaux clients qu'en courriels de rétention. C'est une question de moment, pas de produit.</p>
+        <p>En attendant, notre guide gratuit vous montre comment calculer la part de vos clients qui reviennent, et quoi faire avec ce chiffre.</p>
+        <a class="bouton" href="/guides/taux-de-reachat-shopify/">Lire le guide du taux de réachat</a>
+        <p class="note">Quand vous aurez passé ce cap, revenez remplir ce formulaire : on sera contents de regarder votre boutique.</p>
+      </div>
+
+      <div class="resultat" id="res-unique" tabindex="-1" hidden>
+        <p class="etiquette">Merci, <span data-prenom></span></p>
+        <h2>On n'est probablement pas la bonne équipe pour vous.</h2>
+        <p>Notre méthode repose sur le réachat : faire revenir un client au bon moment, quand son produit se termine. Pour des produits qu'on achète une seule fois, ce levier est beaucoup plus petit, et on préfère vous le dire franchement que de vous vendre un service qui rapporterait peu.</p>
+        <a class="bouton" href="/guides/taux-de-reachat-shopify/">Lire le guide du taux de réachat</a>
+        <p class="note">Si on s'est trompés sur votre cas, écrivez-nous à <a href="mailto:info@revendo.ca">info@revendo.ca</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied-4">
+    <div>
+      <img src="/assets/img/revendo-logo-creme.svg" alt="Revendo" width="94" height="24">
+      <p>Firme de rétention Klaviyo pour les marques Shopify du Québec et du Canada.</p>
+      <p><a href="mailto:info@revendo.ca">info@revendo.ca</a></p>
+    </div>
+    <div>
+      <p class="titre-pied">Services</p>
+      <p><a href="/agence-klaviyo-quebec/">Agence Klaviyo au Québec</a></p>
+      <p><a href="/automatisations-klaviyo/">Automatisations Klaviyo</a></p>
+      <p><a href="/retention-shopify/">Rétention client Shopify</a></p>
+      <p><a href="/audit-klaviyo-gratuit/">Audit Klaviyo gratuit</a></p>
+      <p><a href="/guides/taux-de-reachat-shopify/">Guide : taux de réachat Shopify</a></p>
+    </div>
+    <div>
+      <p class="titre-pied">Revendo</p>
+      <p><a href="/">Accueil</a></p>
+      <p><a href="/#expertises">Expertises</a></p>
+      <p><a href="/#methode">La méthode Délai Réel</a></p>
+      <p><a href="/#faq">Questions fréquentes</a></p>
+    </div>
+    <div>
+      <p class="titre-pied">Légal</p>
+      <p><a href="/confidentialite/">Politique de confidentialité</a></p>
+      <p>Ce site n'utilise aucun témoin (cookie) ni outil de suivi.</p>
+      <p><a href="/en/" hreflang="en-CA" lang="en">English</a></p>
+    </div>
+    <div class="bas">
+      <p>© 2026 Revendo. Revendo est le nom d'entreprise de Loïk Roy, au Québec. Shopify et Klaviyo sont des marques de leurs propriétaires respectifs. Revendo est membre du programme Shopify Partners. Revendo n'est pas affilié à Klaviyo.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/demande.js?v=1" defer></script>
+</body>
+</html>
