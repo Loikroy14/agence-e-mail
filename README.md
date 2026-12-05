@@ -2,22 +2,25 @@
 
 Site d'une page de Revendo, en français (`/`) et en anglais (`/en/`). HTML et CSS statiques, aucune étape de compilation.
 
-## Structure (méthode de Louis)
+## Structure (identité « firme », déc. 2026)
 
-Une page, une promesse, un seul bouton (réserver un appel) :
+Une page, vouvoiement, un seul bouton (demander l'audit gratuit) :
 
-1. Titre qui dit le résultat, avec la cible nommée au-dessus
-1b. Pour qui : catégories, ses mots à lui, « c'est pour toi si » et « pas pour toi si »
-2. Ce qu'on prend en charge : la stratégie, l'exécution, l'analyse et l'amélioration continue (rétention gérée, pas des courriels), avec l'exemple de la série après l'achat
-3. Avant / après
-4. Pourquoi Revendo (au bon moment, bilingue, mesure honnête, géré chaque mois)
-5. Comment ça marche (analyse gratuite, appel, Build si nécessaire, gestion mensuelle)
-6. Les offres : Phase 1 Build 790 $ (une fois, seulement si nécessaire), Phase 2 Manage avec 3 forfaits mensuels (Retention Base 890 $, Retention Growth 1 490 $ mis en avant, Retention Complete 2 490 $), 2 options (SMS Retention dès 300 $/mois, Campaign Expansion 300 $/mois) et le périmètre de ce qui est inclus
-7. Qui est derrière
-8. FAQ
-9. Le même bouton
+1. Héros sombre : « Firme de rétention Klaviyo », titre résultat, tableau de bord d'exemple, bande de confiance
+2. Engagements chiffrés (des engagements, jamais des résultats inventés)
+3. Trois expertises nommées : Automatisations Klaviyo, Campagnes courriel et SMS, Stratégie et analytique de rétention
+4. La méthode Délai Réel (Lire, Segmenter, Déclencher, Mesurer). En anglais : True Timing Method
+5. Avec qui on travaille : seuil de ventes, « on travaille avec vous si » et « pas le bon choix si »
+6. Exemple concret (3 courriels d'une marque fictive)
+7. Écosystème : noms d'outils seulement, sans logos. Emplacement des badges en commentaire
+8. Démarche : audit gratuit, proposition sur mesure, gestion mensuelle
+9. Engagements écrits, fondateur, FAQ, appel final
 
-Couleurs tirées du logo : crème `#F4F1EA`, vert forêt `#14261F`, terracotta `#E2603F` (bouton seulement). Titres en Fraunces, texte en Inter.
+Les prix ne sont plus publiés (décision de Loïk, 3 déc. 2026) : ils sont présentés à l'appel.
+
+Règle des preuves : n'afficher un logo client, un témoignage, un chiffre de résultat ou un badge (Klaviyo, Shopify) que s'il est réel et obtenu. Le badge de niveau Shopify n'est permis qu'à partir du niveau Silver confirmé.
+
+Couleurs tirées du logo : nuit `#0E1C17`, vert forêt `#14261F`, vert du logo `#2F6B4F`, accent sur fond sombre `#4FBF85`. Une seule police : Inter.
 
 ## Voir le site en local
 
