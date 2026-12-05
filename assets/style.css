@@ -299,3 +299,11 @@ a.badge:hover { border-color: var(--accent); }
   .cta-long { display: none; }
   .cta-court { display: inline; }
 }
+
+/* Fondateur visible près du bouton d'audit et dans la citation */
+.fondateur-cta { display: flex; align-items: center; gap: 12px; margin-top: 18px; font-size: .9rem; color: rgba(255,255,255,.7); max-width: 460px; }
+.fondateur-cta b { color: #fff; font-weight: 600; }
+.fondateur-cta img, .fondateur .signature img { border-radius: 50%; object-fit: cover; flex: none; }
+.fondateur-cta img { width: 48px; height: 48px; box-shadow: 0 0 0 2px var(--accent-vif); }
+.fondateur .signature { display: flex; align-items: center; gap: 14px; }
+.fondateur .signature img { width: 56px; height: 56px; }
