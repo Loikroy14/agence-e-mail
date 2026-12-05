@@ -112,8 +112,6 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 .bande li { display: flex; align-items: center; gap: 9px; }
 .bande li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-vif); }
 .bande li.bande-badge::before { display: none; }
-.bande-badge a { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 600; text-decoration: none; }
-.bande-badge img { height: 20px; width: auto; }
 .tb-exemple { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 999px; background: var(--menthe); color: var(--accent); font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
 
 /* Chiffres */
@@ -300,10 +298,18 @@ a.badge:hover { border-color: var(--accent); }
   .cta-court { display: inline; }
 }
 
+/* Badge Shopify dans la bande du héros (même badge que la section Écosystème) */
+.bande li.bande-badge { padding: 0; }
+.badge.badge-sombre { padding: 8px 14px; gap: 10px; }
+.badge.badge-sombre img { height: 32px; }
+.badge.badge-sombre b { font-size: .92rem; }
+.badge.badge-sombre span { font-size: .76rem; }
+
 /* Fondateur visible près du bouton d'audit et dans la citation */
-.fondateur-cta { display: flex; align-items: center; gap: 12px; margin-top: 18px; font-size: .9rem; color: rgba(255,255,255,.7); max-width: 460px; }
-.fondateur-cta b { color: #fff; font-weight: 600; }
-.fondateur-cta img, .fondateur .signature img { border-radius: 50%; object-fit: cover; flex: none; }
-.fondateur-cta img { width: 48px; height: 48px; box-shadow: 0 0 0 2px var(--accent-vif); }
+.fondateur-cta { display: flex; align-items: center; gap: 14px; margin-top: 26px; max-width: 470px; padding: 12px 16px 12px 12px; border: 1px solid var(--ligne-sombre); border-radius: 14px; background: rgba(255,255,255,.04); font-size: .88rem; line-height: 1.45; color: rgba(255,255,255,.7); }
+.fondateur-cta span { display: flex; flex-direction: column; gap: 2px; }
+.fondateur-cta b { color: #fff; font-weight: 600; font-size: .95rem; }
+.fondateur-cta img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 2px var(--accent-vif); }
 .fondateur .signature { display: flex; align-items: center; gap: 14px; }
-.fondateur .signature img { width: 56px; height: 56px; }
+.fondateur .signature img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; }
+@media (min-width: 1000px) { .bande ul { gap: 14px 22px; align-items: center; } }
