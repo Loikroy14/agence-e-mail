@@ -369,3 +369,5 @@ section.prose-section { padding: 80px 0; }
 .tb-resultat { font-size: .72rem; font-weight: 700; color: #fff; background: var(--accent); padding: 3px 10px; border-radius: 999px; }
 .tb-liste li { padding-top: 7px; padding-bottom: 7px; }
 @media (min-width: 761px) { .tb-stats b { font-size: 1.3rem; } }
+.page-tete .badges { margin-top: 22px; }
+@media (min-width: 1000px) { .bande ul { gap: 14px 18px; } }
