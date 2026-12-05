@@ -38,3 +38,15 @@ Puis ouvrir http://localhost:8000.
 - Mettre le lien de réservation dans `RESERVATION` (index.html) et dans `BOOKING` (en/index.html).
 - Retirer le bandeau « Brouillon » et la ligne `<meta name="robots" content="noindex">` dans les deux pages.
 - Dès qu'on a un vrai témoignage, l'ajouter dans la section « Ce qu'on installe » (commentaire dans le code).
+
+## Pages SEO (déc. 2026)
+
+En plus de l'accueil, des pages en français ciblent les recherches des marques :
+
+- `/agence-klaviyo-quebec/` : agence Klaviyo au Québec (Montréal, Québec, partout au Canada)
+- `/automatisations-klaviyo/` : flows Klaviyo pour Shopify
+- `/retention-shopify/` : rétention client Shopify
+- `/audit-klaviyo-gratuit/` : l'offre d'audit gratuit
+- `/guides/taux-de-reachat-shopify/` : guide pratique
+
+Chaque nouvelle page : même en-tête et pied de page, ajout dans `sitemap.xml`, lien depuis le pied de page. Même règle des preuves : aucun client, chiffre de résultat ou partenariat qui ne soit réel. Les chiffres d'exemple sont indiqués comme inventés.

@@ -313,3 +313,52 @@ a.badge:hover { border-color: var(--accent); }
 .fondateur .signature { display: flex; align-items: center; gap: 14px; }
 .fondateur .signature img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; }
 @media (min-width: 1000px) { .bande ul { gap: 14px 22px; align-items: center; } }
+
+/* Pages de services et guides (SEO, déc. 2026) */
+.page-tete { padding: 72px 0 80px; }
+.page-tete .conteneur { max-width: 920px; }
+.page-tete h1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); }
+.page-tete h1 em { font-style: normal; color: var(--accent-vif); }
+.page-tete .mene { font-size: 1.18rem; margin-bottom: 30px; max-width: 720px; }
+.page-tete .fondateur-cta { margin-top: 30px; }
+.fil { font-size: .85rem; margin: 0 0 26px; color: rgba(255,255,255,.6); }
+.fil a { color: rgba(255,255,255,.8); text-decoration: none; }
+.fil a:hover { color: #fff; text-decoration: underline; }
+.fil span[aria-hidden] { margin: 0 8px; }
+section.prose-section { padding: 80px 0; }
+.prose { max-width: 760px; }
+.prose h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-top: 1.6em; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { font-size: 1.2rem; margin-top: 1.6em; }
+.prose p, .prose li { color: #2c3a34; }
+.prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1.2em; }
+.prose li { margin-bottom: 8px; }
+.prose a { color: var(--accent); font-weight: 500; }
+.prose table { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: .95rem; }
+.prose th, .prose td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--ligne); vertical-align: top; }
+.prose th { background: var(--gris); font-weight: 600; }
+.encadre { background: var(--menthe); border-radius: 14px; padding: 22px 24px; margin: 28px 0; }
+.encadre p:last-child { margin-bottom: 0; }
+.encadre b { color: var(--vert); }
+.signature-article { display: flex; align-items: center; gap: 12px; font-size: .9rem; color: rgba(255,255,255,.7); margin-top: 8px; }
+.signature-article img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.cartes-liens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.carte-lien { display: flex; flex-direction: column; border: 1px solid var(--ligne); border-radius: 18px; padding: 28px 26px; background: #fff; text-decoration: none; transition: border-color .15s, transform .15s; }
+.carte-lien:hover { border-color: var(--accent); transform: translateY(-2px); }
+.carte-lien b { font-size: 1.2rem; letter-spacing: -0.02em; margin-bottom: 8px; }
+.carte-lien span { color: var(--doux); font-size: .95rem; }
+.carte-lien em { font-style: normal; color: var(--accent); font-weight: 600; margin-top: auto; padding-top: 16px; font-size: .92rem; }
+.pied .conteneur.pied-4 { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
+@media (max-width: 980px) {
+  .cartes-liens { grid-template-columns: 1fr; }
+  .pied .conteneur.pied-4 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  .page-tete { padding: 48px 0 64px; }
+  section.prose-section { padding: 56px 0; }
+  .prose table { display: block; overflow-x: auto; font-size: .88rem; }
+  .prose th, .prose td { padding: 8px; min-width: 110px; }
+  .pied .conteneur.pied-4 { grid-template-columns: 1fr; }
+}
+.expertise .lien-plus { margin: 18px 0 0; font-weight: 600; }
+.expertise .lien-plus a { color: var(--accent); }
