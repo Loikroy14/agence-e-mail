@@ -50,3 +50,13 @@ En plus de l'accueil, des pages en français ciblent les recherches des marques 
 - `/guides/taux-de-reachat-shopify/` : guide pratique
 
 Chaque nouvelle page : même en-tête et pied de page, ajout dans `sitemap.xml`, lien depuis le pied de page. Même règle des preuves : aucun client, chiffre de résultat ou partenariat qui ne soit réel. Les chiffres d'exemple sont indiqués comme inventés.
+
+## Formulaire de qualification (déc. 2026)
+
+Tous les boutons « Demander mon audit gratuit » mènent à `/demande/` (anglais : `/en/request/`), plus à Cal.com directement.
+
+- Six questions. La réponse s'affiche dans la page dès qu'on soumet (`assets/demande.js`) :
+  - **On peut vous prendre** : ventes de 5 000 $ par mois ou plus (ou « je préfère ne pas le dire ») et produit qui se rachète (oui ou en partie). Redirection vers Cal.com après 4 secondes, avec le prénom, le courriel et la boutique déjà remplis.
+  - **Moins de 5 000 $** ou **achats uniques** : message poli et lien vers le guide du taux de réachat.
+- Chaque réponse est enregistrée par `functions/api/demande.js` dans la base Cloudflare D1 `revendo-demandes` (table `demandes`), branchée dans `wrangler.toml`. Si l'enregistrement échoue, le visiteur n'est jamais bloqué.
+- Pour changer le seuil ou les questions : `assets/demande.js` et les deux pages du formulaire.

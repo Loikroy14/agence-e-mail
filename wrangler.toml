@@ -1,0 +1,10 @@
+# Configuration Cloudflare Pages du site revendo.ca (projet « agence-e-mail »).
+# Sert seulement à brancher la base D1 qui garde les réponses du formulaire /demande/.
+name = "agence-e-mail"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "revendo-demandes"
+database_id = "4cc219ea-ee22-4a1b-b0bf-6bab1a682b75"
