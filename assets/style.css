@@ -362,3 +362,10 @@ section.prose-section { padding: 80px 0; }
 }
 .expertise .lien-plus { margin: 18px 0 0; font-weight: 600; }
 .expertise .lien-plus a { color: var(--accent); }
+
+/* Carte du héros : parcours multicanal */
+.tb-canal { font-size: .7rem; font-weight: 600; color: var(--vert); background: var(--gris); border: 1px solid var(--ligne); padding: 2px 9px; border-radius: 999px; }
+.tb-retour { background: var(--menthe); }
+.tb-resultat { font-size: .72rem; font-weight: 700; color: #fff; background: var(--accent); padding: 3px 10px; border-radius: 999px; }
+.tb-liste li { padding-top: 7px; padding-bottom: 7px; }
+@media (min-width: 761px) { .tb-stats b { font-size: 1.3rem; } }
