@@ -43,7 +43,7 @@ Puis ouvrir http://localhost:8000.
 
 En plus de l'accueil, des pages en français ciblent les recherches des marques :
 
-- `/agence-klaviyo-quebec/` : agence Klaviyo au Québec (Montréal, Québec, partout au Canada)
+- `/agence-klaviyo-quebec/` : agence Klaviyo au Québec (page locale ; le site vise le Canada et les États-Unis)
 - `/automatisations-klaviyo/` : flows Klaviyo pour Shopify
 - `/retention-shopify/` : rétention client Shopify
 - `/audit-klaviyo-gratuit/` : l'offre d'audit gratuit
