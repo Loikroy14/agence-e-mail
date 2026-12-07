@@ -2,7 +2,7 @@
 //
 // Règles (dans l'ordre) :
 // 1. Seules les pages qui existent dans les deux langues sont concernées (PAIRES ci-dessous).
-//    Les pages SEO en français seulement ne bougent jamais.
+//    Une page sans traduction ne bouge jamais.
 // 2. Les robots (Google, Bing, aperçus de liens...) ne sont jamais redirigés : ils voient chaque URL telle quelle,
 //    et les balises hreflang leur disent quelle est la version de l'autre langue.
 // 3. Le choix du visiteur gagne toujours : dès qu'il navigue dans le site (y compris avec le bouton
@@ -16,6 +16,11 @@ const PAIRES = [
   ["/", "/en/"],
   ["/confidentialite/", "/en/privacy/"],
   ["/demande/", "/en/request/"],
+  ["/agence-klaviyo-quebec/", "/en/klaviyo-agency/"],
+  ["/automatisations-klaviyo/", "/en/klaviyo-flows/"],
+  ["/retention-shopify/", "/en/shopify-retention/"],
+  ["/audit-klaviyo-gratuit/", "/en/free-klaviyo-audit/"],
+  ["/guides/taux-de-reachat-shopify/", "/en/guides/shopify-repeat-purchase-rate/"],
 ];
 
 const VERS_EN = new Map(PAIRES.map(([fr, en]) => [fr, en]));

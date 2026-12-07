@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify Repeat Purchase Rate: How to Calculate It (Guide) | Revendo</title>
+  <meta name="description" content="How to calculate your Shopify store&#x27;s repeat purchase rate (2nd order rate) and repurchase timing, with a worked example and the pitfalls to avoid.">
+  <link rel="canonical" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/">
+  <link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/guides/taux-de-reachat-shopify/">
+  <link rel="alternate" hreflang="en-CA" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/">
+  <link rel="alternate" hreflang="x-default" href="https://revendo.ca/guides/taux-de-reachat-shopify/">
+  <meta property="og:title" content="Shopify repeat purchase rate: how to calculate the share of customers who come back">
+  <meta property="og:description" content="How to calculate your Shopify store&#x27;s repeat purchase rate (2nd order rate) and repurchase timing, with a worked example and the pitfalls to avoid.">
+  <meta property="og:url" content="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://revendo.ca/assets/img/og-revendo-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Revendo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0E1C17">
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/#page", "url": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/", "name": "Shopify repeat purchase rate: how to calculate the share of customers who come back", "description": "How to calculate your Shopify store's repeat purchase rate (2nd order rate) and repurchase timing, with a worked example and the pitfalls to avoid.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://revendo.ca/#site"}, "about": {"@id": "https://revendo.ca/#organisation"}, "breadcrumb": {"@id": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/#crumbs"}}, {"@type": "BreadcrumbList", "@id": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/#crumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://revendo.ca/en/"}, {"@type": "ListItem", "position": 2, "name": "Shopify repeat purchase rate", "item": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"}]}, {"@type": "FAQPage", "@id": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/#faq", "inLanguage": "en-CA", "mainEntity": [{"@type": "Question", "name": "What's the difference between repeat purchase rate and retention rate?", "acceptedAnswer": {"@type": "Answer", "text": "The repeat purchase rate (or 2nd order rate) measures the share of customers who bought at least twice. Retention rate is a broader term, often used to track the share of customers still active over the months. For a Shopify store, the 2nd order rate is the simplest place to start."}}, {"@type": "Question", "name": "Over how many days should I measure?", "acceptedAnswer": {"@type": "Answer", "text": "Pick a window a little longer than the normal time it takes to use up your product. For a product that lasts a month, 90 days is a good starting point."}}, {"@type": "Question", "name": "Can I calculate it without an app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shopify's cohort report is enough to start, or an export of your orders in a spreadsheet."}}]}, {"@type": "Article", "@id": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/#article", "headline": "Shopify repeat purchase rate: how to calculate the share of customers who come back", "description": "How to calculate your Shopify store's repeat purchase rate (2nd order rate) and repurchase timing, with a worked example and the pitfalls to avoid.", "inLanguage": "en-CA", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Person", "name": "Loïk Roy", "jobTitle": "Founder", "worksFor": {"@type": "ProfessionalService", "@id": "https://revendo.ca/#organisation", "name": "Revendo", "url": "https://revendo.ca/"}, "image": "https://revendo.ca/assets/img/loik-roy.jpg"}, "publisher": {"@type": "ProfessionalService", "@id": "https://revendo.ca/#organisation", "name": "Revendo", "url": "https://revendo.ca/"}, "mainEntityOfPage": {"@id": "https://revendo.ca/en/guides/shopify-repeat-purchase-rate/#page"}, "image": "https://revendo.ca/assets/img/og-revendo-en.png"}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=25">
+</head>
+<body>
+
+<header class="entete sur-sombre">
+  <div class="conteneur">
+    <a class="logo" href="/en/"><img src="/assets/img/revendo-logo-creme.svg" alt="Revendo" width="110" height="28"></a>
+    <nav aria-label="Main navigation">
+      <a href="/en/klaviyo-agency/">Klaviyo agency</a>
+      <a href="/en/klaviyo-flows/">Flows</a>
+      <a href="/en/shopify-retention/">Shopify retention</a>
+      <a href="/en/#method">Method</a>
+    </nav>
+    <a class="langue" href="/guides/taux-de-reachat-shopify/" hreflang="fr-CA" lang="fr">Français</a>
+    <a class="lien-appel" href="#book"><span class="cta-long">Request my free audit</span><span class="cta-court">Free audit</span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-tete sombre">
+    <div class="conteneur">
+      <nav class="fil" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Shopify repeat purchase rate</span></nav>
+      <p class="etiquette">Guide · Shopify retention</p>
+      <h1>Shopify repeat purchase rate: <em>how to calculate it.</em></h1>
+      <p class="mene">Out of 100 customers who buy once, how many come back? Here's how to measure it in Shopify, find your repurchase timing and avoid the most common pitfalls.</p>
+      <div class="actions">
+        <a class="bouton" href="#book">Request my free audit</a>
+      </div>
+      <div class="signature-article"><img src="/assets/img/loik-roy.jpg" alt="Loïk Roy" width="40" height="40"><span>By <strong>Loïk Roy</strong>, founder of Revendo · December 6, 2026</span></div>
+    </div>
+  </section>
+
+  <section class="prose-section">
+    <div class="conteneur prose">
+      <h2>Why this number comes first</h2>
+      <p>The repeat purchase rate answers a single question: <strong>of all the customers who bought once, what share came back to buy again?</strong> It's the simplest number for knowing whether your store brings customers back, and the first one we look at in an audit.</p>
+      <p>It's also called the 2nd order rate or the returning customer rate.</p>
+
+      <h2>The formula</h2>
+      <div class="encadre">
+        <p><b>2nd order rate</b> = customers with at least 2 orders ÷ customers with at least 1 order, for the same acquisition period.</p>
+      </div>
+      <p>The important detail is the <strong>period</strong>. A customer who bought yesterday hasn't had time to come back yet. To be fair, you compare customers who all had the same amount of time to reorder.</p>
+
+      <h2>A worked example</h2>
+      <p>Take a fictional store that sells coffee in 340 g bags:</p>
+      <table>
+        <thead><tr><th>Month of 1st order</th><th>New customers</th><th>Came back within 90 days</th><th>90-day rate</th></tr></thead>
+        <tbody>
+          <tr><td>June</td><td>200</td><td>38</td><td>19%</td></tr>
+          <tr><td>July</td><td>240</td><td>41</td><td>17%</td></tr>
+          <tr><td>August</td><td>180</td><td>36</td><td>20%</td></tr>
+        </tbody>
+      </table>
+      <p>Made-up numbers for the example. What matters is the method: each group of customers is followed for the same length of time (90 days), which lets you compare months and see whether changes to your emails make a difference.</p>
+
+      <h2>Where to find these numbers in Shopify</h2>
+      <ol>
+        <li>In your Shopify admin, open <strong>Analytics</strong>, then <strong>Reports</strong>.</li>
+        <li>Look for the <strong>customer cohort analysis</strong> report. It groups your customers by the month of their first order and shows how many came back afterwards.</li>
+        <li>The analytics dashboard also shows a <strong>returning customer rate</strong>. It's useful for a quick look, but it mixes new and existing customers in a period: the cohort view is more reliable.</li>
+      </ol>
+      <p>Report names and availability can vary with your Shopify plan. You can also export your orders and do the math in a spreadsheet.</p>
+
+      <h2>Repurchase timing</h2>
+      <p>The second number to know is the <strong>repurchase timing</strong>: the number of days between the 1st and 2nd order. To find it, take the customers who reordered, count the days between their two orders, then look at the <strong>median</strong> (the middle value), which is less affected by extreme cases than an average.</p>
+      <p>Do it <strong>by product</strong> if you can. A 30 ml serum and a family size don't have the same timing. That timing tells you when to send the replenishment reminder, instead of the same day 30 for everyone. It's the heart of our <a href="/en/#method">True Timing Method</a>.</p>
+
+      <h2>Pitfalls to avoid</h2>
+      <ul>
+        <li><strong>Comparing periods of different lengths.</strong> Recent customers have had less time to come back.</li>
+        <li><strong>Counting orders instead of customers.</strong> A customer who orders 5 times should count only once.</li>
+        <li><strong>Forgetting guest checkouts.</strong> Check that orders placed without an account are tied to the right customer by email.</li>
+        <li><strong>Mixing in sale periods.</strong> Black Friday customers don't behave like March customers.</li>
+        <li><strong>Relying only on sales attributed by Klaviyo.</strong> They measure the effect of emails under Klaviyo's rules, not your store's retention.</li>
+      </ul>
+
+      <h2>What next?</h2>
+      <p>Once you know your starting point, track the same number every month, with the same method. To move it up, the levers are explained on our pages about <a href="/en/shopify-retention/">Shopify customer retention</a> and <a href="/en/klaviyo-flows/">Klaviyo flows</a>.</p>
+      <p>If you'd like us to look at your store, the <a href="/en/free-klaviyo-audit/">free audit</a> starts there.</p>
+    </div>
+  </section>
+
+  <section class="gris" id="faq">
+    <div class="conteneur">
+      <p class="etiquette">Frequently asked questions</p>
+      <h2>What people ask us.</h2>
+      <div class="faq">
+        <details>
+          <summary>What's the difference between repeat purchase rate and retention rate?</summary>
+          <p>The repeat purchase rate (or 2nd order rate) measures the share of customers who bought at least twice. Retention rate is a broader term, often used to track the share of customers still active over the months. For a Shopify store, the 2nd order rate is the simplest place to start.</p>
+        </details>
+        <details>
+          <summary>Over how many days should I measure?</summary>
+          <p>Pick a window a little longer than the normal time it takes to use up your product. For a product that lasts a month, 90 days is a good starting point.</p>
+        </details>
+        <details>
+          <summary>Can I calculate it without an app?</summary>
+          <p>Yes. Shopify's cohort report is enough to start, or an export of your orders in a spreadsheet.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="conteneur">
+      <p class="etiquette">Keep reading</p>
+      <h2>Other pages that might help.</h2>
+      <div class="cartes-liens" style="margin-top:36px">
+        <a class="carte-lien" href="/en/shopify-retention/"><b>Shopify customer retention</b><span>Bring back the people who already bought, and measure it in Shopify.</span><em>Read the page →</em></a>
+        <a class="carte-lien" href="/en/klaviyo-flows/"><b>Klaviyo flows</b><span>The flows that bring customers back, tuned to your real data.</span><em>Read the page →</em></a>
+        <a class="carte-lien" href="/en/free-klaviyo-audit/"><b>Free Klaviyo audit</b><span>We go through your store as a customer and show you what's missing.</span><em>Read the page →</em></a>
+        <a class="carte-lien" href="/en/klaviyo-agency/"><b>Klaviyo agency</b><span>A Canadian firm that runs your Klaviyo, in English and French.</span><em>Read the page →</em></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final sombre" id="book">
+    <div class="conteneur">
+      <p class="etiquette">Free audit</p>
+      <h2>Let's see how many of your customers come back.</h2>
+      <p class="mene">Book 15 minutes. Before the call, we go through your store as a customer and send you what we saw in a 3-minute video.</p>
+      <a class="bouton" href="#book">Request my free audit</a>
+      <span class="sous-bouton">Six questions, one minute, then you pick a time in our calendar. No commitment.</span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied-4">
+    <div>
+      <img src="/assets/img/revendo-logo-creme.svg" alt="Revendo" width="94" height="24">
+      <p>Klaviyo retention firm for Shopify brands in Quebec and Canada.</p>
+      <p><a href="mailto:info@revendo.ca">info@revendo.ca</a></p>
+    </div>
+    <div>
+      <p class="titre-pied">Services</p>
+      <p><a href="/en/klaviyo-agency/">Klaviyo agency</a></p>
+      <p><a href="/en/klaviyo-flows/">Klaviyo flows</a></p>
+      <p><a href="/en/shopify-retention/">Shopify customer retention</a></p>
+      <p><a href="/en/free-klaviyo-audit/">Free Klaviyo audit</a></p>
+      <p><a href="/en/guides/shopify-repeat-purchase-rate/">Guide: repeat purchase rate</a></p>
+    </div>
+    <div>
+      <p class="titre-pied">Revendo</p>
+      <p><a href="/en/">Home</a></p>
+      <p><a href="/en/#expertise">Expertise</a></p>
+      <p><a href="/en/#method">The True Timing Method</a></p>
+      <p><a href="/en/#faq">FAQ</a></p>
+    </div>
+    <div>
+      <p class="titre-pied">Legal</p>
+      <p><a href="/en/privacy/">Privacy policy</a></p>
+      <p>No tracking tools. One cookie only, to remember your language.</p>
+      <p><a href="/guides/taux-de-reachat-shopify/" hreflang="fr-CA" lang="fr">Français</a></p>
+    </div>
+    <div class="bas">
+      <p>© 2026 Revendo. Revendo is the business name of Loïk Roy, in Quebec. Shopify and Klaviyo are trademarks of their respective owners. Revendo is a member of the Shopify Partners program. Revendo is not affiliated with Klaviyo.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Booking link: same as the home page (qualification form, then Cal.com).
+  const BOOKING = "/en/request/";
+  if (BOOKING) {
+    document.querySelectorAll('a[href="#book"]').forEach(a => {
+      a.href = BOOKING;
+    });
+  }
+</script>
+</body>
+</html>
