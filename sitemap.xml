@@ -2,49 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://revendo.ca/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/"/>
   </url>
   <url>
     <loc>https://revendo.ca/en/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/"/>
   </url>
   <url>
     <loc>https://revendo.ca/agence-klaviyo-quebec/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/agence-klaviyo-quebec/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/klaviyo-agency/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/klaviyo-agency/"/>
   </url>
   <url>
     <loc>https://revendo.ca/automatisations-klaviyo/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/automatisations-klaviyo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/klaviyo-flows/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/klaviyo-flows/"/>
   </url>
   <url>
     <loc>https://revendo.ca/retention-shopify/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/retention-shopify/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/shopify-retention/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/shopify-retention/"/>
   </url>
   <url>
-    <loc>https://revendo.ca/audit-klaviyo-gratuit/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/audit-klaviyo-gratuit/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-klaviyo-audit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-klaviyo-audit/"/>
+    <loc>https://revendo.ca/analyse-gratuite/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/analyse-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-analysis/"/>
   </url>
   <url>
     <loc>https://revendo.ca/guides/taux-de-reachat-shopify/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/guides/taux-de-reachat-shopify/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
@@ -85,11 +85,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/shopify-retention/"/>
   </url>
   <url>
-    <loc>https://revendo.ca/en/free-klaviyo-audit/</loc>
+    <loc>https://revendo.ca/en/free-analysis/</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/audit-klaviyo-gratuit/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-klaviyo-audit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-klaviyo-audit/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/analyse-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-analysis/"/>
   </url>
   <url>
     <loc>https://revendo.ca/en/guides/shopify-repeat-purchase-rate/</loc>

@@ -15,13 +15,21 @@
 const PAIRES = [
   ["/", "/en/"],
   ["/confidentialite/", "/en/privacy/"],
-  ["/demande/", "/en/request/"],
   ["/agence-klaviyo-quebec/", "/en/klaviyo-agency/"],
   ["/automatisations-klaviyo/", "/en/klaviyo-flows/"],
   ["/retention-shopify/", "/en/shopify-retention/"],
-  ["/audit-klaviyo-gratuit/", "/en/free-klaviyo-audit/"],
+  ["/analyse-gratuite/", "/en/free-analysis/"],
   ["/guides/taux-de-reachat-shopify/", "/en/guides/shopify-repeat-purchase-rate/"],
 ];
+
+// Anciennes adresses fusionnées dans la page « Analyse gratuite » (déc. 2026) : redirection permanente (301).
+// Elles sont gérées ici parce que Cloudflare Pages n'applique pas le fichier _redirects aux routes servies par une fonction.
+const REDIRECTIONS = new Map([
+  ["/demande/", "/analyse-gratuite/"],
+  ["/audit-klaviyo-gratuit/", "/analyse-gratuite/"],
+  ["/en/request/", "/en/free-analysis/"],
+  ["/en/free-klaviyo-audit/", "/en/free-analysis/"],
+]);
 
 const VERS_EN = new Map(PAIRES.map(([fr, en]) => [fr, en]));
 const VERS_FR = new Map(PAIRES.map(([fr, en]) => [en, fr]));
@@ -80,6 +88,11 @@ export async function onRequest(context) {
 
   const url = new URL(request.url);
   const chemin = normaliser(url.pathname);
+
+  const nouvelle = REDIRECTIONS.get(chemin);
+  if (nouvelle) {
+    return new Response(null, { status: 301, headers: { Location: nouvelle + url.search } });
+  }
   const langueDeLaPage = VERS_EN.has(chemin) ? "fr" : VERS_FR.has(chemin) ? "en" : null;
   if (!langueDeLaPage) return next();
 
