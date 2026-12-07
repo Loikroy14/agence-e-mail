@@ -1,5 +1,15 @@
 {
   "version": 1,
-  "include": ["/", "/index.html", "/en", "/en/*", "/confidentialite", "/confidentialite/*", "/demande", "/demande/*", "/api/*"],
+  "include": [
+    "/", "/index.html", "/en", "/en/*",
+    "/confidentialite", "/confidentialite/*",
+    "/demande", "/demande/*",
+    "/agence-klaviyo-quebec", "/agence-klaviyo-quebec/*",
+    "/automatisations-klaviyo", "/automatisations-klaviyo/*",
+    "/retention-shopify", "/retention-shopify/*",
+    "/audit-klaviyo-gratuit", "/audit-klaviyo-gratuit/*",
+    "/guides/*",
+    "/api/*"
+  ],
   "exclude": []
 }
