@@ -61,10 +61,12 @@
   <button type="button" aria-label="Close">×</button>
 </div>
 <script>
-  // Propose l'autre langue si le navigateur la préfère. Aucune redirection, rien n'est enregistré.
+  // Filet de sécurité : le serveur affiche déjà la langue du navigateur (functions/_middleware.js).
+  // Si le visiteur a choisi une langue (témoin revendo_langue), on ne lui propose plus l'autre.
   (function () {
     var langues = navigator.languages || [navigator.language || ""];
     var premiere = (langues[0] || "").toLowerCase().slice(0, 2);
+    if (/(?:^|;\s*)revendo_langue=/.test(document.cookie)) return;
     if (premiere !== "en") return;
     var b = document.getElementById("autre-langue");
     b.hidden = false;

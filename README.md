@@ -60,3 +60,14 @@ Tous les boutons « Demander mon audit gratuit » mènent à `/demande/` (anglai
   - **Moins de 5 000 $** ou **achats uniques** : message poli et lien vers le guide du taux de réachat.
 - Chaque réponse est enregistrée par `functions/api/demande.js` dans la base Cloudflare D1 `revendo-demandes` (table `demandes`), branchée dans `wrangler.toml`. Si l'enregistrement échoue, le visiteur n'est jamais bloqué.
 - Pour changer le seuil ou les questions : `assets/demande.js` et les deux pages du formulaire.
+
+## Langue automatique (déc. 2026)
+
+Le visiteur voit le site dans la langue de son navigateur, sans rien cliquer (`functions/_middleware.js`) :
+
+- Concerne seulement les pages qui existent dans les deux langues : `/` ↔ `/en/`, `/confidentialite/` ↔ `/en/privacy/`, `/demande/` ↔ `/en/request/`. Les pages SEO en français seulement ne sont jamais redirigées.
+- Navigateur en français → version française. En anglais, ou dans une autre langue (espagnol, allemand...) → version anglaise. Sans en-tête de langue, rien ne bouge.
+- Les robots (Google, Bing, aperçus de liens) ne sont jamais redirigés : chaque URL garde sa langue, et les balises hreflang relient les deux versions.
+- Le bouton « English » / « Français » reste. Dès que le visiteur navigue dans le site, son choix est gardé un an dans le témoin `revendo_langue` (fonctionnel, aucun suivi) et on ne le redirige plus.
+- `_routes.json` limite la fonction à ces pages et à `/api/*` : les images, le CSS et les autres pages restent servis directement.
+- Nouvelle page traduite : ajouter la paire dans `PAIRES` (middleware), ses deux chemins dans `_routes.json`, et les balises hreflang (fr-CA, en-CA, x-default) dans les deux pages.
