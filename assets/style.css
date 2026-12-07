@@ -396,3 +396,4 @@ section.prose-section { padding: 80px 0; }
 .resultat { outline: none; }
 .prose .resultat .bouton { margin: 8px 0 14px; color: #fff; font-weight: 600; }
 .resultat .note { color: var(--doux); font-size: .92rem; }
+.bande ul { justify-content: flex-start; } /* 3 badges : alignement à gauche quand la bande passe sur 2 lignes */
