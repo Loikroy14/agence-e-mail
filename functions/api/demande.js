@@ -4,9 +4,8 @@
 // si l'enregistrement échoue, le visiteur n'est jamais bloqué.
 //
 // Alerte courriel : à chaque nouvelle demande, un courriel part vers ALERTE_A (voir wrangler.toml)
-// par l'API REST de Cloudflare Email Service. Il faut deux secrets dans le projet Pages :
-// CF_EMAIL_TOKEN (jeton API avec la permission « Email Sending: Edit ») et CF_ACCOUNT_ID.
-// Sans ces secrets, rien ne part et le formulaire fonctionne quand même. L'envoi se fait
+// par Resend (forfait gratuit : 3 000 courriels par mois). Il faut un secret dans le projet Pages :
+// RESEND_API_KEY. Sans ce secret, rien ne part et le formulaire fonctionne quand même. L'envoi se fait
 // après la réponse au visiteur (waitUntil) : il ne ralentit jamais le formulaire.
 
 const LIMITES = {
@@ -29,7 +28,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   for (const [cle, max] of Object.entries(LIMITES)) v[cle] = String(d[cle] ?? "").trim().slice(0, max);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.courriel)) return vide(400);
 
-  if (env.CF_EMAIL_TOKEN && env.CF_ACCOUNT_ID && env.ALERTE_A) waitUntil(alerte(env, v));
+  if (env.RESEND_API_KEY && env.ALERTE_A) waitUntil(alerte(env, v));
 
   if (!env.DB) return vide(204);
   try {
@@ -73,12 +72,12 @@ async function alerte(env, v) {
     "Répondre à ce courriel écrit directement au client.",
   ];
   try {
-    const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${env.CF_ACCOUNT_ID}/email/sending/send`, {
+    const r = await fetch("https://api.resend.com/emails", {
       method: "POST",
-      headers: { Authorization: `Bearer ${env.CF_EMAIL_TOKEN}`, "Content-Type": "application/json" },
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({
-        from: { address: env.ALERTE_DE || "alertes@revendo.ca", name: "Site Revendo" },
-        to: env.ALERTE_A,
+        from: `Site Revendo <${env.ALERTE_DE || "alertes@revendo.ca"}>`,
+        to: env.ALERTE_A.split(",").map((a) => a.trim()),
         reply_to: v.courriel,
         subject: sujet,
         text: lignes.join("\n"),

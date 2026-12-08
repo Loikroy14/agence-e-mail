@@ -58,12 +58,11 @@ Le formulaire est dans la page `/analyse-gratuite/` (anglais : `/en/free-analysi
   - **On peut vous prendre** : ventes de 5 000 $ par mois ou plus (ou « je préfère ne pas le dire ») et produit qui se rachète (oui ou en partie). Message : réponse par courriel sous 24 h ouvrables, puis vidéo d'analyse d'ici 3 jours ouvrables. Aucune prise de rendez-vous en ligne (Cal.com retiré en déc. 2026).
   - **Moins de 5 000 $** ou **achats uniques** : message poli et lien vers le guide du taux de réachat.
 - Chaque réponse est enregistrée par `functions/api/demande.js` dans la base Cloudflare D1 `revendo-demandes` (table `demandes`). Si l'enregistrement échoue, le visiteur n'est jamais bloqué.
-- **Alerte courriel** : à chaque demande, `functions/api/demande.js` envoie un résumé à `ALERTE_A` (dans `wrangler.toml`, `info@revendo.ca` par défaut) par l'API REST de Cloudflare Email Service. Répondre à l'alerte écrit directement au client. Réglage à faire une fois dans Cloudflare :
-  1. **Email Service > Email Sending > Onboard Domain** : choisir `revendo.ca`. Cloudflare ajoute ses enregistrements sur le sous-domaine `cf-bounce` (SPF, DKIM) et un DMARC ; les MX de Zoho ne sont pas touchés.
-  2. **Mon profil > API Tokens > Create Token** : permission de compte « Email Sending: Edit ».
-  3. Projet Pages `agence-e-mail` **> Settings > Variables and Secrets** (Production) : ajouter les secrets `CF_EMAIL_TOKEN` (le jeton) et `CF_ACCOUNT_ID` (l'identifiant du compte), puis redéployer.
-  - Email Sending vers une adresse quelconque demande le forfait Workers Paid (5 $ US par mois). Si le tableau de bord le demande, c'est ce forfait, ou ajouter `info@revendo.ca` comme adresse de destination vérifiée.
-  - Sans ces secrets, aucune alerte ne part, mais le formulaire et la base D1 fonctionnent. En cas d'échec, l'erreur est dans les journaux de la fonction.
+- **Alerte courriel** : à chaque demande, `functions/api/demande.js` envoie un résumé à `ALERTE_A` (dans `wrangler.toml`, `info@revendo.ca` par défaut) par Resend, forfait gratuit (3 000 courriels par mois, 100 par jour). Répondre à l'alerte écrit directement au client. Réglage à faire une fois :
+  1. Créer un compte gratuit sur resend.com, puis **Domains > Add Domain** : `revendo.ca`. Ajouter les enregistrements DNS proposés (ou bouton de configuration automatique Cloudflare). Ils sont sur le sous-domaine `send` et une clé DKIM : les MX de Zoho ne sont pas touchés.
+  2. **API Keys > Create API Key** (permission « Sending access »).
+  3. Projet Pages `agence-e-mail` **> Settings > Variables and Secrets** (Production) : secret `RESEND_API_KEY`, puis redéployer.
+  - Sans ce secret, aucune alerte ne part, mais le formulaire et la base D1 fonctionnent. En cas d'échec, l'erreur est dans les journaux de la fonction.
   - Prix des pages : projets à partir de 790 $, gestion mensuelle à partir de 890 $ par mois (prix de départ, pas de forfaits).
 
 ## Langue automatique (déc. 2026)
