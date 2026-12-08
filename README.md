@@ -55,10 +55,16 @@ Chaque nouvelle page : même en-tête et pied de page, ajout dans `sitemap.xml`,
 Le formulaire est dans la page `/analyse-gratuite/` (anglais : `/en/free-analysis/`), juste sous le héros. Les anciennes adresses `/demande/`, `/audit-klaviyo-gratuit/`, `/en/request/` et `/en/free-klaviyo-audit/` redirigent en 301 (dans `functions/_middleware.js`, car Cloudflare Pages n'applique pas `_redirects` aux routes servies par une fonction).
 
 - Six questions. La réponse s'affiche dans la page dès qu'on soumet (`assets/demande.js`) :
-  - **On peut vous prendre** : ventes de 5 000 $ par mois ou plus (ou « je préfère ne pas le dire ») et produit qui se rachète (oui ou en partie). Message : l'analyse vidéo arrive par courriel d'ici 3 jours ouvrables. Un appel Cal.com est proposé en option, sans redirection automatique.
+  - **On peut vous prendre** : ventes de 5 000 $ par mois ou plus (ou « je préfère ne pas le dire ») et produit qui se rachète (oui ou en partie). Message : réponse par courriel sous 24 h ouvrables, puis vidéo d'analyse d'ici 3 jours ouvrables. Aucune prise de rendez-vous en ligne (Cal.com retiré en déc. 2026).
   - **Moins de 5 000 $** ou **achats uniques** : message poli et lien vers le guide du taux de réachat.
 - Chaque réponse est enregistrée par `functions/api/demande.js` dans la base Cloudflare D1 `revendo-demandes` (table `demandes`). Si l'enregistrement échoue, le visiteur n'est jamais bloqué.
-- Attention : sans réservation Cal.com obligatoire, aucune alerte n'arrive par courriel. Il faut consulter la base D1 (ou y brancher une alerte).
+- **Alerte courriel** : à chaque demande, `functions/api/demande.js` envoie un résumé à `ALERTE_A` (dans `wrangler.toml`, `info@revendo.ca` par défaut) par l'API REST de Cloudflare Email Service. Répondre à l'alerte écrit directement au client. Réglage à faire une fois dans Cloudflare :
+  1. **Email Service > Email Sending > Onboard Domain** : choisir `revendo.ca`. Cloudflare ajoute ses enregistrements sur le sous-domaine `cf-bounce` (SPF, DKIM) et un DMARC ; les MX de Zoho ne sont pas touchés.
+  2. **Mon profil > API Tokens > Create Token** : permission de compte « Email Sending: Edit ».
+  3. Projet Pages `agence-e-mail` **> Settings > Variables and Secrets** (Production) : ajouter les secrets `CF_EMAIL_TOKEN` (le jeton) et `CF_ACCOUNT_ID` (l'identifiant du compte), puis redéployer.
+  - Email Sending vers une adresse quelconque demande le forfait Workers Paid (5 $ US par mois). Si le tableau de bord le demande, c'est ce forfait, ou ajouter `info@revendo.ca` comme adresse de destination vérifiée.
+  - Sans ces secrets, aucune alerte ne part, mais le formulaire et la base D1 fonctionnent. En cas d'échec, l'erreur est dans les journaux de la fonction.
+  - Prix des pages : projets à partir de 790 $, gestion mensuelle à partir de 890 $ par mois (prix de départ, pas de forfaits).
 
 ## Langue automatique (déc. 2026)
 
