@@ -54,7 +54,7 @@ const ETIQUETTES = {
 };
 const lisible = (cle, val) => (ETIQUETTES[cle] && ETIQUETTES[cle][val]) || val || "—";
 
-async function alerte(env, v) {
+export async function alerte(env, v) {
   const accepte = v.resultat === "oui";
   const sujet = (accepte ? "Nouvelle demande d'analyse : " : "Demande hors cible : ") + (v.boutique || v.courriel);
   const lignes = [
@@ -84,8 +84,11 @@ async function alerte(env, v) {
         text: lignes.join("\n"),
       }),
     });
-    if (!r.ok) console.error("demande : alerte courriel refusée", r.status, await r.text());
+    const detail = await r.text();
+    if (!r.ok) console.error("demande : alerte courriel refusée", r.status, detail);
+    return { ok: r.ok, statut: r.status, detail: detail.slice(0, 600) };
   } catch (e) {
     console.error("demande : alerte courriel impossible", e);
+    return { ok: false, statut: 0, detail: String(e).slice(0, 300) };
   }
 }
