@@ -9,7 +9,7 @@
     "/automatisations-klaviyo", "/automatisations-klaviyo/*",
     "/retention-shopify", "/retention-shopify/*",
     "/audit-klaviyo-gratuit", "/audit-klaviyo-gratuit/*",
-    "/guides/*",
+    "/guides/*", "/comparatifs", "/comparatifs/*",
     "/api/*"
   ],
   "exclude": []

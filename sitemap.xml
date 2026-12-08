@@ -98,4 +98,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
   </url>
+  <url>
+    <loc>https://revendo.ca/comparatifs/klaviyo-vs-omnisend/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/comparatifs/klaviyo-vs-omnisend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
+  </url>
+  <url>
+    <loc>https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/comparatifs/klaviyo-vs-omnisend/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
+  </url>
 </urlset>
