@@ -453,3 +453,8 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 .phase:has(.prix-depart) .prix-depart { margin-top: auto; }
 .phase:has(.prix-depart) > p:nth-last-child(2) { margin-bottom: 14px; }
 .phase .prix-depart, .phase .prix-depart strong { line-height: 1.6rem; }
+.sommaire { border: 1px solid rgba(14,28,23,.15); border-radius: 12px; padding: 20px 24px; margin: 0 0 2em; background: rgba(14,28,23,.03); }
+.sommaire-titre { font-weight: 700; margin: 0 0 .5em; }
+.sommaire ol { margin: 0; padding-left: 1.2em; }
+.sommaire li { margin: .25em 0; }
+.prose h2[id] { scroll-margin-top: 96px; }
