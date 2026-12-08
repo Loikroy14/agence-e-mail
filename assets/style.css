@@ -406,3 +406,38 @@ section.prose-section { padding: 80px 0; }
   .bande li:not(.bande-badge) { justify-content: flex-start; padding-top: 0; }
   .bande li.bande-badge + li:not(.bande-badge) { margin-top: 6px; }
 }
+
+/* Restructuration « analyse gratuite » (7 déc. 2026) */
+/* Carte du héros : exemple d'analyse de boutique */
+.tb-alerte { font-size: .7rem; font-weight: 600; color: #8A2D24; background: #FBECE9; border: 1px solid #F1D3CD; padding: 2px 9px; border-radius: 999px; }
+.tb-liste .tb-etat { font-size: .7rem; padding: 2px 9px; }
+/* Démarche en 5 étapes (liste ordonnée) */
+ol.demarche { list-style: none; margin: 0; padding: 0; }
+.demarche.cinq { grid-template-columns: repeat(5, 1fr); gap: 22px; }
+.demarche.cinq .phase h3 { font-size: 1.15rem; }
+.demarche.cinq .phase p:last-child { font-size: .95rem; }
+@media (max-width: 1100px) and (min-width: 981px) { .demarche.cinq { grid-template-columns: repeat(3, 1fr); } }
+/* Bouton d'appel sous une section */
+.cta-section { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.cta-section p { margin: 0; color: var(--doux); font-size: .95rem; }
+/* Sous-titre dans une section (formats de mandat) */
+.sous-titre-section { font-size: 1.45rem; letter-spacing: -0.03em; margin: 72px 0 26px; }
+/* Engagements sur 3 colonnes (6 cartes) */
+.engagements.six { grid-template-columns: repeat(3, 1fr); }
+.gris .engagement { background: #fff; }
+@media (max-width: 680px) {
+  .sous-titre-section { margin-top: 52px; }
+  .cta-section { margin-top: 36px; }
+  .tb-liste li { grid-template-columns: 52px 1fr auto; gap: 8px; }
+}
+/* Page « Analyse gratuite » : le formulaire est la première section après le héros */
+#formulaire, #form { scroll-margin-top: 80px; }
+.prose-section.gris .prose p, .prose-section.gris .prose li { color: #2c3a34; }
+.prose .bouton { color: #fff; text-decoration: none; }
+@media (max-width: 980px) {
+  .demarche.cinq { grid-template-columns: 1fr 1fr; }
+  .engagements.six { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  .demarche.cinq, .engagements.six { grid-template-columns: 1fr; }
+}

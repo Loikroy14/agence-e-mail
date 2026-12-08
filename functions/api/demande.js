@@ -1,4 +1,4 @@
-// Enregistre chaque réponse du formulaire de qualification (/demande/ et /en/request/)
+// Enregistre chaque réponse du formulaire de qualification (/analyse-gratuite/ et /en/free-analysis/)
 // dans la base D1 « revendo-demandes » (liaison DB, voir wrangler.toml).
 // La réponse au visiteur (on peut vous prendre ou non) est calculée dans la page :
 // si l'enregistrement échoue, le visiteur n'est jamais bloqué.

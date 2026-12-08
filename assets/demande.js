@@ -1,6 +1,9 @@
-// Formulaire de qualification : la réponse s'affiche tout de suite, sans attendre le serveur.
+// Formulaire de l'analyse gratuite (/analyse-gratuite/, /en/free-analysis/).
+// La réponse s'affiche tout de suite, sans attendre le serveur.
 // On peut vous prendre : ventes de 5 000 $ par mois ou plus (ou « je préfère ne pas le dire »)
 // ET un produit qui se rachète (oui ou en partie). Sinon : message poli et guide gratuit.
+// Accepté : on confirme que l'analyse vidéo arrive par courriel. L'appel Cal.com est proposé, jamais imposé
+// (plus de redirection automatique vers l'agenda).
 (function () {
   var f = document.getElementById("demande");
   if (!f) return;
@@ -44,7 +47,6 @@
       u.searchParams.set("notes", (d.langue.indexOf("fr") === 0 ? "Boutique : " : "Store: ") + d.boutique);
       var lien = document.getElementById("lien-cal");
       lien.href = u.toString();
-      setTimeout(function () { location.href = u.toString(); }, 4000);
     }
   });
 })();

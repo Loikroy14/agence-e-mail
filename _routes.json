@@ -4,6 +4,7 @@
     "/", "/index.html", "/en", "/en/*",
     "/confidentialite", "/confidentialite/*",
     "/demande", "/demande/*",
+    "/analyse-gratuite", "/analyse-gratuite/*",
     "/agence-klaviyo-quebec", "/agence-klaviyo-quebec/*",
     "/automatisations-klaviyo", "/automatisations-klaviyo/*",
     "/retention-shopify", "/retention-shopify/*",
