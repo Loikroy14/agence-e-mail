@@ -1,5 +1,8 @@
 # Configuration Cloudflare Pages du site revendo.ca (projet « agence-e-mail »).
-# Sert seulement à brancher la base D1 qui garde les réponses du formulaire /demande/.
+# Branche la base D1 qui garde les réponses du formulaire d'analyse gratuite,
+# et règle l'alerte courriel envoyée à chaque nouvelle demande (functions/api/demande.js).
+# Les deux secrets CF_EMAIL_TOKEN et CF_ACCOUNT_ID se mettent dans le tableau de bord Pages
+# (Settings > Variables and Secrets), jamais dans ce fichier.
 name = "agence-e-mail"
 pages_build_output_dir = "."
 compatibility_date = "2026-11-01"
@@ -8,3 +11,7 @@ compatibility_date = "2026-11-01"
 binding = "DB"
 database_name = "revendo-demandes"
 database_id = "4cc219ea-ee22-4a1b-b0bf-6bab1a682b75"
+
+[vars]
+ALERTE_A = "info@revendo.ca"      # où arrive l'alerte de chaque nouvelle demande
+ALERTE_DE = "alertes@revendo.ca"  # expéditeur (le domaine revendo.ca doit être ajouté dans Email Sending)
