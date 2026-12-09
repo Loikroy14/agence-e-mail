@@ -1,0 +1,54 @@
+# Revendo
+
+> Revendo (revendo.ca) est une agence de rétention et de marketing par courriel (Klaviyo) pour les boutiques Shopify, fondée au Québec par Loïk Roy. Elle sert des marques au Canada et aux États-Unis, en français et en anglais. Revendo s'occupe uniquement de ce qui se passe après le premier achat : automatisations Klaviyo (flows), campagnes courriel et SMS, segmentation et réachat. Chaque mandat commence par une analyse gratuite de la boutique, puis une proposition sur mesure, sans forfaits tout faits.
+
+> Revendo (revendo.ca) is a Klaviyo email marketing and customer retention agency for Shopify stores, founded in Quebec, Canada, by Loïk Roy. It serves brands in Canada and the United States, in English and French. Revendo focuses only on what happens after the first purchase: Klaviyo flows, email and SMS campaigns, segmentation and repeat purchases. Every engagement starts with a free store analysis, followed by a tailored proposal, with no fixed packages.
+
+## Faits clés / Key facts
+
+- Nom / Name : Revendo
+- Site : https://revendo.ca/ (français) et https://revendo.ca/en/ (English)
+- Fondateur / Founder : Loïk Roy, qui fait chaque analyse lui-même
+- Siège / Based in : Québec, Canada
+- Clientèle / Who it serves : boutiques Shopify du Canada et des États-Unis qui font 5 000 $ de ventes par mois ou plus et vendent un produit qu'on rachète (soins de la peau, café et thé, suppléments, produits pour animaux, produits ménagers naturels, alimentation)
+- Services : automatisations Klaviyo (bienvenue, panier abandonné, navigation abandonnée, après l'achat, rappel de réachat, relance des clients endormis), campagnes courriel et SMS, segmentation, migration vers Klaviyo, mesure du taux de 2e commande dans Shopify
+- Langues / Languages : français et anglais (courriels rédigés dans les deux langues)
+- Prix / Pricing : projets à partir de 790 $, gestion mensuelle à partir de 890 $ par mois, facturés en CAD au Canada et en USD aux États-Unis. L'analyse initiale est gratuite. Gestion au mois, sans engagement long.
+- Délais : réponse par courriel sous 24 h ouvrables, analyse livrée en vidéo d'ici 3 jours ouvrables, aucun appel obligatoire
+- Certifications : Klaviyo practitioner certificate et Certificat de délivrabilité (Klaviyo Académie), détenus par Loïk Roy. Revendo est membre du programme Shopify Partners. Revendo n'est pas un partenaire officiel de Klaviyo ni affilié à Klaviyo.
+- Conformité : LCAP (loi canadienne anti-pourriel), CAN-SPAM et consentement SMS aux États-Unis
+- Ce que Revendo ne fait pas / Not offered : publicité payante, création ou refonte de sites web
+- Contact : info@revendo.ca, ou le formulaire https://revendo.ca/analyse-gratuite/
+- Instagram : https://www.instagram.com/revendo.ca/
+
+## Pages principales (français)
+
+- [Accueil](https://revendo.ca/): agence de rétention Shopify et Klaviyo, approche, services, prix de départ et FAQ
+- [Agence Klaviyo au Québec](https://revendo.ca/agence-klaviyo-quebec/): ce que fait une agence Klaviyo, pourquoi une équipe québécoise, comment choisir
+- [Automatisations Klaviyo](https://revendo.ca/automatisations-klaviyo/): les 5 flows qui font revenir les clients Shopify
+- [Rétention client Shopify](https://revendo.ca/retention-shopify/): mesurer le taux de 2e commande et le délai de réachat
+- [Analyse gratuite](https://revendo.ca/analyse-gratuite/): ce que comprend l'analyse et comment la demander
+
+## Guides et comparatifs (français)
+
+- [Taux de réachat Shopify : comment le calculer](https://revendo.ca/guides/taux-de-reachat-shopify/): méthode, exemple chiffré et pièges à éviter
+- [Klaviyo vs Omnisend pour Shopify](https://revendo.ca/comparatifs/klaviyo-vs-omnisend/): comparatif factuel en 6 points
+
+## Main pages (English)
+
+- [Home](https://revendo.ca/en/): Shopify retention agency, approach, services, starting prices and FAQ
+- [Klaviyo agency for Shopify brands](https://revendo.ca/en/klaviyo-agency/): retention-only, bilingual Klaviyo agency based in Quebec
+- [Klaviyo flows](https://revendo.ca/en/klaviyo-flows/): the 5 flows that bring Shopify customers back
+- [Shopify customer retention](https://revendo.ca/en/shopify-retention/): measure your 2nd order rate and repurchase timing
+- [Free analysis](https://revendo.ca/en/free-analysis/): what the free store analysis includes and how to request it
+
+## Guides and comparisons (English)
+
+- [Shopify repeat purchase rate: how to calculate it](https://revendo.ca/en/guides/shopify-repeat-purchase-rate/): method, worked example and pitfalls
+- [Klaviyo vs Omnisend for Shopify](https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/): a factual comparison in 6 points
+
+## Optional
+
+- [Politique de confidentialité](https://revendo.ca/confidentialite/)
+- [Privacy policy](https://revendo.ca/en/privacy/)
+- [Sitemap](https://revendo.ca/sitemap.xml)
