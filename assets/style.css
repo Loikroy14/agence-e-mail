@@ -475,3 +475,11 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 
 /* Fil d'Ariane : le lien se distingue aussi par un soulignement, pas seulement par la couleur */
 .fil a { text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); }
+/* Délai, places pilotes et garantie (principes de la page d'offre) */
+.delais-heros { margin: 14px 0 0; font-size: .92rem; font-weight: 600; color: rgba(255,255,255,.82); }
+.pilote { margin-top: 40px; padding: 28px 30px; border: 1px solid var(--ligne); border-radius: 14px; background: var(--menthe); }
+.pilote .etiquette { margin-bottom: 6px; }
+.pilote h3 { margin: 0 0 .4em; }
+.pilote p { max-width: 720px; }
+.pilote .bouton { margin-top: 8px; }
+.garantie-finale { margin: 22px auto 0; font-size: .95rem; color: rgba(255,255,255,.82); }
