@@ -1,0 +1,22 @@
+# En-têtes HTTP de Cloudflare Pages (fichiers statiques).
+# Sécurité : empêche l'affichage du site dans un cadre d'un autre site, le reniflage de type,
+# et limite les informations envoyées aux autres sites.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Polices : ne changent jamais.
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Feuille de style : chaque page l'appelle avec ?v=N, qu'on augmente à chaque changement.
+/assets/style.css
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images et script : une semaine (pas de numéro de version dans leur adresse).
+/assets/img/*
+  Cache-Control: public, max-age=604800
+/assets/demande.js
+  Cache-Control: public, max-age=86400

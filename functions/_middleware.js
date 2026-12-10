@@ -20,6 +20,7 @@ const PAIRES = [
   ["/retention-shopify/", "/en/shopify-retention/"],
   ["/analyse-gratuite/", "/en/free-analysis/"],
   ["/guides/taux-de-reachat-shopify/", "/en/guides/shopify-repeat-purchase-rate/"],
+  ["/comparatifs/klaviyo-vs-omnisend/", "/en/comparisons/klaviyo-vs-omnisend/"],
 ];
 
 // Anciennes adresses fusionnées dans la page « Analyse gratuite » (déc. 2026) : redirection permanente (301).

@@ -26,7 +26,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (d.site_web) return vide(204); // champ piège : un robot l'a rempli
 
   const v = {};
-  for (const [cle, max] of Object.entries(LIMITES)) v[cle] = String(d[cle] ?? "").trim().slice(0, max);
+  // Retours de ligne et caractères de contrôle retirés : ils ne doivent jamais arriver dans l'objet du courriel d'alerte.
+  for (const [cle, max] of Object.entries(LIMITES)) v[cle] = String(d[cle] ?? "").replace(/[\u0000-\u001f\u007f]+/g, " ").trim().slice(0, max);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.courriel)) return vide(400);
 
   if (env.CF_EMAIL_TOKEN && env.CF_ACCOUNT_ID && env.ALERTE_A) waitUntil(alerte(env, v));

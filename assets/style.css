@@ -467,3 +467,11 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 
 /* Bande de badges sous l'en-tête des pages secondaires */
 .page-tete .bande { margin-top: 48px; }
+
+/* Correctif de contraste : le bouton de l'en-tête prenait la couleur des liens du menu
+   (règle plus précise « .entete a:not(.logo) »). Il garde maintenant le texte prévu. */
+.entete a.lien-appel, .entete a.lien-appel:hover { color: #fff; }
+.entete.sur-sombre a.lien-appel, .entete.sur-sombre a.lien-appel:hover { color: var(--nuit); }
+
+/* Fil d'Ariane : le lien se distingue aussi par un soulignement, pas seulement par la couleur */
+.fil a { text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); }
