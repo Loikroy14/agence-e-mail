@@ -37,7 +37,9 @@ const VERS_FR = new Map(PAIRES.map(([fr, en]) => [en, fr]));
 const TEMOIN = "revendo_langue";
 const UN_AN = 60 * 60 * 24 * 365;
 
-const ROBOTS = /bot|crawl|spider|slurp|mediapartners|facebookexternalhit|facebot|embedly|preview|lighthouse|headless|pagespeed|validator|curl|wget|python|monitor/i;
+// Les assistants IA (ChatGPT-User, Perplexity-User, Claude-User...) n'ont pas toujours « bot » dans leur nom :
+// on les nomme pour qu'ils voient chaque page dans sa propre langue, sans redirection.
+const ROBOTS = /bot|crawl|spider|chatgpt|openai|oai-|perplexity|claude|anthropic|mistral|cohere|gemini|duckassist|meta-externalagent|slurp|mediapartners|facebookexternalhit|facebot|embedly|preview|lighthouse|headless|pagespeed|validator|curl|wget|python|monitor/i;
 
 // Langue préférée parmi fr et en, selon Accept-Language. null si l'en-tête est absent.
 export function languePreferee(entete) {
