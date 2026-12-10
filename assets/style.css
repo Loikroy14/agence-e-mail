@@ -464,3 +464,6 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 .pied .reseaux a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); color: rgba(255,255,255,.85); transition: background-color .2s, border-color .2s, color .2s; }
 .pied .reseaux a:hover, .pied .reseaux a:focus-visible { background: #fff; border-color: #fff; color: var(--nuit); text-decoration: none; }
 .pied .reseaux svg { display: block; }
+
+/* Bande de badges sous l'en-tête des pages secondaires */
+.page-tete .bande { margin-top: 48px; }
