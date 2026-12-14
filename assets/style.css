@@ -483,3 +483,5 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 .pilote p { max-width: 720px; }
 .pilote .bouton { margin-top: 8px; }
 .garantie-finale { margin: 22px auto 0; font-size: .95rem; color: rgba(255,255,255,.82); }
+.phase ul.inclus { margin: 12px 0 0; padding-left: 18px; color: var(--doux); }
+.phase ul.inclus li { margin: 6px 0; }
