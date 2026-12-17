@@ -13,7 +13,7 @@
 - Clientèle / Who it serves : boutiques Shopify du Canada et des États-Unis de 5 000 $ à 40 000 $ de ventes par mois, sans équipe marketing, qui vendent un produit qu'on rachète (soins de la peau, café et thé, suppléments, produits pour animaux, produits ménagers naturels, alimentation)
 - Services : automatisations Klaviyo (bienvenue, panier abandonné, navigation abandonnée, après l'achat, rappel de réachat, relance des clients endormis), campagnes courriel et SMS, segmentation, migration vers Klaviyo, mesure du taux de 2e commande dans Shopify
 - Langues / Languages : français et anglais (courriels rédigés dans les deux langues)
-- Prix / Pricing : installation 390 $, puis 290 $ par mois ; correctif ciblé dès 690 $ ; facturés en CAD au Canada et en USD aux États-Unis. L'analyse initiale est gratuite. Au mois, 30 jours d'avis pour arrêter.
+- Prix / Pricing : installation 390 $, puis 290 $ par mois ; correctif ciblé dès 690 $ ; facturés en CAD au Canada et en USD aux États-Unis. L'analyse initiale est gratuite. 3 mois minimum, puis au mois, avec 30 jours d'avis pour arrêter.
 - Délais : réponse par courriel sous 24 h ouvrables, analyse livrée en vidéo d'ici 3 jours ouvrables, aucun appel obligatoire
 - Certifications : Klaviyo practitioner certificate et Certificat de délivrabilité (Klaviyo Académie), détenus par Loïk Roy. Revendo est membre du programme Shopify Partners. Revendo n'est pas un partenaire officiel de Klaviyo ni affilié à Klaviyo.
 - Conformité : LCAP (loi canadienne anti-pourriel), CAN-SPAM et consentement SMS aux États-Unis
