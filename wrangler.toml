@@ -1,5 +1,5 @@
 # Configuration Cloudflare Pages du site revendo.ca (projet « agence-e-mail »).
-# Branche la base D1 qui garde les réponses du formulaire d'analyse gratuite,
+# Branche la base D1 qui garde les réponses du formulaire du post LinkedIn gratuit,
 # et règle l'alerte courriel envoyée à chaque nouvelle demande (functions/api/demande.js).
 # Les deux secrets CF_EMAIL_TOKEN et CF_ACCOUNT_ID se mettent dans le tableau de bord Pages
 # (Settings > Variables and Secrets), jamais dans ce fichier.

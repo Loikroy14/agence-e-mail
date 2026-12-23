@@ -485,3 +485,9 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 .garantie-finale { margin: 22px auto 0; font-size: .95rem; color: rgba(255,255,255,.82); }
 .phase ul.inclus { margin: 12px 0 0; padding-left: 18px; color: var(--doux); }
 .phase ul.inclus li { margin: 6px 0; }
+
+/* Site posts LinkedIn (déc. 2026) */
+.lien-plus { margin-top: 22px; font-weight: 600; }
+.lien-plus a { color: var(--accent); }
+.etape .lettre { font-size: clamp(2.4rem, 4vw, 3.4rem); white-space: nowrap; }
+.methode-note a { color: var(--accent-vif); }

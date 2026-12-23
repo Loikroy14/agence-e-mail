@@ -1,4 +1,4 @@
-// Enregistre chaque réponse du formulaire de qualification (/analyse-gratuite/ et /en/free-analysis/)
+// Enregistre chaque réponse du formulaire du post gratuit (/post-gratuit/ et /en/free-post/)
 // dans la base D1 « revendo-demandes » (liaison DB, voir wrangler.toml).
 // La réponse au visiteur (on peut vous prendre ou non) est calculée dans la page :
 // si l'enregistrement échoue, le visiteur n'est jamais bloqué.
@@ -46,31 +46,33 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
 export const onRequest = () => vide(405);
 
+// Les colonnes de la base gardent leurs anciens noms ; depuis déc. 2026 (posts LinkedIn) :
+// boutique = profil LinkedIn, ventes = prix d'un service, rachat = fréquence de publication, outil = métier.
 const ETIQUETTES = {
-  ventes: { "moins-5k": "Moins de 5 000 $", "5k-20k": "5 000 $ à 20 000 $", "20k-100k": "20 000 $ à 100 000 $", "100k-plus": "Plus de 100 000 $", "ne-pas-dire": "Préfère ne pas le dire" },
-  rachat: { oui: "Oui", "en-partie": "En partie", unique: "Achats uniques" },
-  outil: { klaviyo: "Klaviyo", autre: "Un autre outil", aucun: "Aucun" },
-  objectif: { "faire-revenir": "Faire revenir les clients", automatisations: "Automatisations", deleguer: "Confier courriels et SMS", "voir-ce-qui-manque": "Voir ce qui manque" },
-  resultat: { oui: "ACCEPTÉE : réponse promise sous 24 h ouvrables, vidéo d'ici 3 jours ouvrables", ventes: "Refusée (moins de 5 000 $ par mois)", unique: "Refusée (achats uniques)" },
+  ventes: { "moins-2k": "Moins de 2 000 $", "2k-10k": "2 000 $ à 10 000 $", "10k-plus": "Plus de 10 000 $", "ne-pas-dire": "Préfère ne pas le dire" },
+  rachat: { jamais: "Presque jamais", parfois: "De temps en temps", "chaque-semaine": "Chaque semaine" },
+  outil: { coach: "Coach d'affaires", consultant: "Consultant", agence: "Fondateur d'agence", courtier: "Courtier", comptable: "Comptable ou fiscaliste", avocat: "Avocat ou notaire", autre: "Autre service aux entreprises" },
+  objectif: { clients: "Avoir des clients", credibilite: "Être une référence", temps: "Gagner du temps", essayer: "Voir ce que ça donne" },
+  resultat: { oui: "ACCEPTÉE : réponse promise sous 24 h ouvrables, post gratuit d'ici 3 jours ouvrables", prix: "Hors cible (services de moins de 2 000 $)" },
 };
 const lisible = (cle, val) => (ETIQUETTES[cle] && ETIQUETTES[cle][val]) || val || "—";
 
 export async function alerte(env, v) {
   const accepte = v.resultat === "oui";
-  const sujet = (accepte ? "Nouvelle demande d'analyse : " : "Demande hors cible : ") + (v.boutique || v.courriel);
+  const sujet = (accepte ? "Nouvelle demande de post gratuit : " : "Demande hors cible : ") + (v.boutique || v.courriel);
   const lignes = [
     `Résultat : ${lisible("resultat", v.resultat)}`,
     "",
     `Prénom : ${v.prenom || "—"}`,
     `Courriel : ${v.courriel}`,
-    `Boutique : ${v.boutique || "—"}`,
-    `Ventes par mois : ${lisible("ventes", v.ventes)}`,
-    `Rachat : ${lisible("rachat", v.rachat)}`,
-    `Outil courriel : ${lisible("outil", v.outil)}`,
+    `Profil LinkedIn : ${v.boutique || "—"}`,
+    `Prix d'un service : ${lisible("ventes", v.ventes)}`,
+    `Publie sur LinkedIn : ${lisible("rachat", v.rachat)}`,
+    `Métier : ${lisible("outil", v.outil)}`,
     `Objectif : ${lisible("objectif", v.objectif)}`,
     `Langue : ${v.langue || "—"} · Page : ${v.page || "—"}`,
     "",
-    accepte ? "À faire : répondre au client sous 24 h ouvrables, puis envoyer la vidéo d'analyse d'ici 3 jours ouvrables." : "Le visiteur a vu le message de refus poli. Rien à faire, sauf si tu veux le relancer.",
+    accepte ? "À faire : répondre sous 24 h ouvrables, puis envoyer le post gratuit d'ici 3 jours ouvrables." : "Le visiteur a vu le message de refus poli. Rien à faire, sauf si tu veux le relancer.",
     "Répondre à ce courriel écrit directement au client.",
   ];
   try {

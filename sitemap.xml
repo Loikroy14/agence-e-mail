@@ -2,114 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://revendo.ca/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/"/>
   </url>
   <url>
     <loc>https://revendo.ca/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/"/>
   </url>
   <url>
-    <loc>https://revendo.ca/agence-klaviyo-quebec/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/agence-klaviyo-quebec/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/klaviyo-agency/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/klaviyo-agency/"/>
+    <loc>https://revendo.ca/redaction-posts-linkedin/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/redaction-posts-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/linkedin-ghostwriting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/linkedin-ghostwriting/"/>
   </url>
   <url>
-    <loc>https://revendo.ca/automatisations-klaviyo/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/automatisations-klaviyo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/klaviyo-flows/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/klaviyo-flows/"/>
+    <loc>https://revendo.ca/en/linkedin-ghostwriting/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/redaction-posts-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/linkedin-ghostwriting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/linkedin-ghostwriting/"/>
   </url>
   <url>
-    <loc>https://revendo.ca/retention-shopify/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/retention-shopify/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/shopify-retention/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/shopify-retention/"/>
+    <loc>https://revendo.ca/post-gratuit/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/post-gratuit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-post/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-post/"/>
   </url>
   <url>
-    <loc>https://revendo.ca/analyse-gratuite/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/analyse-gratuite/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-analysis/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-analysis/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/guides/taux-de-reachat-shopify/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/guides/taux-de-reachat-shopify/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
+    <loc>https://revendo.ca/en/free-post/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/post-gratuit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-post/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-post/"/>
   </url>
   <url>
     <loc>https://revendo.ca/confidentialite/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/privacy/"/>
   </url>
   <url>
     <loc>https://revendo.ca/en/privacy/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/privacy/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/en/klaviyo-agency/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/agence-klaviyo-quebec/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/klaviyo-agency/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/klaviyo-agency/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/en/klaviyo-flows/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/automatisations-klaviyo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/klaviyo-flows/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/klaviyo-flows/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/en/shopify-retention/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/retention-shopify/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/shopify-retention/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/shopify-retention/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/en/free-analysis/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/analyse-gratuite/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/free-analysis/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/free-analysis/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/en/guides/shopify-repeat-purchase-rate/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/guides/taux-de-reachat-shopify/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/guides/shopify-repeat-purchase-rate/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/comparatifs/klaviyo-vs-omnisend/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/comparatifs/klaviyo-vs-omnisend/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
-  </url>
-  <url>
-    <loc>https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://revendo.ca/comparatifs/klaviyo-vs-omnisend/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/"/>
   </url>
 </urlset>
