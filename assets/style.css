@@ -111,7 +111,6 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 .bande ul { list-style: none; margin: 0; padding: 26px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; font-size: .9rem; color: rgba(255,255,255,.75); }
 .bande li { display: flex; align-items: center; gap: 9px; }
 .bande li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-vif); }
-.bande li.bande-badge::before { display: none; }
 .tb-exemple { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 999px; background: var(--menthe); color: var(--accent); font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
 
 /* Chiffres */
@@ -212,14 +211,6 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 .engagement h3 { font-size: 1.05rem; }
 .engagement p { font-size: .93rem; color: var(--doux); margin: 0; }
 
-/* Badges et certifications (n'afficher que ce qui est réellement obtenu) */
-.badges { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
-.badge { display: flex; align-items: center; gap: 12px; border: 1px solid var(--ligne); border-radius: 12px; padding: 12px 16px; background: #fff; font-size: .9rem; }
-.badge img { height: 44px; width: auto; }
-.badge span { display: flex; flex-direction: column; color: var(--doux); font-size: .82rem; }
-.badge b { color: var(--nuit); font-size: .98rem; letter-spacing: -0.01em; }
-a.badge { text-decoration: none; color: inherit; }
-a.badge:hover { border-color: var(--accent); }
 
 /* Fondateur */
 .fondateur { display: grid; grid-template-columns: 1fr 1.6fr; gap: 56px; align-items: center; }
@@ -298,14 +289,7 @@ a.badge:hover { border-color: var(--accent); }
   .cta-court { display: inline; }
 }
 
-/* Badge Shopify dans la bande du héros (même badge que la section Écosystème) */
-.bande li.bande-badge { padding: 0; }
-.badge.badge-sombre { padding: 8px 14px; gap: 10px; }
-.badge.badge-sombre img { height: 32px; }
-.badge.badge-sombre b { font-size: .92rem; }
-.badge.badge-sombre span { font-size: .76rem; }
-
-/* Fondateur visible près du bouton d'audit et dans la citation */
+/* Fondateur visible près du bouton principal et dans la citation */
 .fondateur-cta { display: flex; align-items: center; gap: 14px; margin-top: 26px; max-width: 470px; padding: 12px 16px 12px 12px; border: 1px solid var(--ligne-sombre); border-radius: 14px; background: rgba(255,255,255,.04); font-size: .88rem; line-height: 1.45; color: rgba(255,255,255,.7); }
 .fondateur-cta span { display: flex; flex-direction: column; gap: 2px; }
 .fondateur-cta b { color: #fff; font-weight: 600; font-size: .95rem; }
@@ -369,7 +353,6 @@ section.prose-section { padding: 80px 0; }
 .tb-resultat { font-size: .72rem; font-weight: 700; color: #fff; background: var(--accent); padding: 3px 10px; border-radius: 999px; }
 .tb-liste li { padding-top: 7px; padding-bottom: 7px; }
 @media (min-width: 761px) { .tb-stats b { font-size: 1.3rem; } }
-.page-tete .badges { margin-top: 22px; }
 @media (min-width: 1000px) { .bande ul { gap: 14px 18px; } }
 
 /* Formulaire de qualification (/demande/, /en/request/) */
@@ -396,19 +379,15 @@ section.prose-section { padding: 80px 0; }
 .resultat { outline: none; }
 .prose .resultat .bouton { margin: 8px 0 14px; color: #fff; font-weight: 600; }
 .resultat .note { color: var(--doux); font-size: .92rem; }
-/* Bande du héros (7 déc.) : 3 badges de même taille sur une ligne, les 3 points alignés en dessous */
+/* Bande du héros : les points clés sur 3 colonnes */
 .bande ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 18px; align-items: stretch; }
-.bande li.bande-badge { display: flex; }
-.bande li.bande-badge .badge { width: 100%; height: 100%; }
-.bande li:not(.bande-badge) { justify-content: center; padding-top: 6px; }
+.bande li { justify-content: center; padding-top: 6px; }
 @media (max-width: 760px) {
   .bande ul { grid-template-columns: 1fr; gap: 10px; }
-  .bande li:not(.bande-badge) { justify-content: flex-start; padding-top: 0; }
-  .bande li.bande-badge + li:not(.bande-badge) { margin-top: 6px; }
+  .bande li { justify-content: flex-start; padding-top: 0; }
 }
 
-/* Restructuration « analyse gratuite » (7 déc. 2026) */
-/* Carte du héros : exemple d'analyse de boutique */
+/* Carte du héros : exemple de semaine LinkedIn */
 .tb-alerte { font-size: .7rem; font-weight: 600; color: #8A2D24; background: #FBECE9; border: 1px solid #F1D3CD; padding: 2px 9px; border-radius: 999px; }
 .tb-liste .tb-etat { font-size: .7rem; padding: 2px 9px; }
 /* Démarche en 5 étapes (liste ordonnée) */
@@ -420,7 +399,7 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 /* Bouton d'appel sous une section */
 .cta-section { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
 .cta-section p { margin: 0; color: var(--doux); font-size: .95rem; }
-/* Sous-titre dans une section (formats de mandat) */
+/* Sous-titre dans une section */
 .sous-titre-section { font-size: 1.45rem; letter-spacing: -0.03em; margin: 72px 0 26px; }
 /* Engagements sur 3 colonnes (6 cartes) */
 .engagements.six { grid-template-columns: repeat(3, 1fr); }
@@ -430,7 +409,7 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
   .cta-section { margin-top: 36px; }
   .tb-liste li { grid-template-columns: 52px 1fr auto; gap: 8px; }
 }
-/* Page « Analyse gratuite » : le formulaire est la première section après le héros */
+/* Page « Post gratuit » : le formulaire est la première section après le héros */
 #formulaire, #form { scroll-margin-top: 80px; }
 .prose-section.gris .prose p, .prose-section.gris .prose li { color: #2c3a34; }
 .prose .bouton { color: #fff; text-decoration: none; }
@@ -465,7 +444,7 @@ ol.demarche { list-style: none; margin: 0; padding: 0; }
 .pied .reseaux a:hover, .pied .reseaux a:focus-visible { background: #fff; border-color: #fff; color: var(--nuit); text-decoration: none; }
 .pied .reseaux svg { display: block; }
 
-/* Bande de badges sous l'en-tête des pages secondaires */
+/* Bande de points clés sous l'en-tête des pages secondaires */
 .page-tete .bande { margin-top: 48px; }
 
 /* Correctif de contraste : le bouton de l'en-tête prenait la couleur des liens du menu
