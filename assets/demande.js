@@ -1,8 +1,10 @@
-// Formulaire de l'analyse gratuite (/analyse-gratuite/, /en/free-analysis/).
+// Formulaire du post LinkedIn gratuit (/post-gratuit/, /en/free-post/).
 // La réponse s'affiche tout de suite, sans attendre le serveur.
-// On peut vous prendre : ventes de 5 000 $ par mois ou plus (ou « je préfère ne pas le dire »)
-// ET un produit qui se rachète (oui ou en partie). Sinon : message poli et guide gratuit.
-// Accepté : on promet une réponse par courriel sous 24 h ouvrables et la vidéo d'analyse d'ici 3 jours ouvrables.
+// Les noms des champs restent ceux de la base D1 (functions/api/demande.js) :
+//   boutique = profil LinkedIn, ventes = prix d'un service, rachat = fréquence de publication,
+//   outil = métier, objectif = objectif.
+// Cible : services de 2 000 $ ou plus (ou « je préfère ne pas le dire »). Sinon : message poli.
+// Accepté : réponse par courriel sous 24 h ouvrables et post gratuit d'ici 3 jours ouvrables.
 // Aucune prise de rendez-vous en ligne : Loïk reçoit une alerte courriel à chaque demande (functions/api/demande.js).
 (function () {
   var f = document.getElementById("demande");
@@ -15,8 +17,7 @@
     new FormData(f).forEach(function (val, cle) { d[cle] = String(val).trim(); });
 
     var resultat = "oui";
-    if (d.ventes === "moins-5k") resultat = "ventes";
-    else if (d.rachat === "unique") resultat = "unique";
+    if (d.ventes === "moins-2k") resultat = "prix";
     d.resultat = resultat;
     d.langue = document.documentElement.lang;
     d.page = location.pathname;

@@ -3,13 +3,15 @@
   "include": [
     "/", "/index.html", "/en", "/en/*",
     "/confidentialite", "/confidentialite/*",
+    "/redaction-posts-linkedin", "/redaction-posts-linkedin/*",
+    "/post-gratuit", "/post-gratuit/*",
     "/demande", "/demande/*",
     "/analyse-gratuite", "/analyse-gratuite/*",
     "/agence-klaviyo-quebec", "/agence-klaviyo-quebec/*",
     "/automatisations-klaviyo", "/automatisations-klaviyo/*",
     "/retention-shopify", "/retention-shopify/*",
     "/audit-klaviyo-gratuit", "/audit-klaviyo-gratuit/*",
-    "/guides/*", "/comparatifs", "/comparatifs/*",
+    "/guides", "/guides/*", "/comparatifs", "/comparatifs/*",
     "/api/*"
   ],
   "exclude": []

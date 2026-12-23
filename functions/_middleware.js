@@ -15,21 +15,35 @@
 const PAIRES = [
   ["/", "/en/"],
   ["/confidentialite/", "/en/privacy/"],
-  ["/agence-klaviyo-quebec/", "/en/klaviyo-agency/"],
-  ["/automatisations-klaviyo/", "/en/klaviyo-flows/"],
-  ["/retention-shopify/", "/en/shopify-retention/"],
-  ["/analyse-gratuite/", "/en/free-analysis/"],
-  ["/guides/taux-de-reachat-shopify/", "/en/guides/shopify-repeat-purchase-rate/"],
-  ["/comparatifs/klaviyo-vs-omnisend/", "/en/comparisons/klaviyo-vs-omnisend/"],
+  ["/redaction-posts-linkedin/", "/en/linkedin-ghostwriting/"],
+  ["/post-gratuit/", "/en/free-post/"],
 ];
 
-// Anciennes adresses fusionnées dans la page « Analyse gratuite » (déc. 2026) : redirection permanente (301).
-// Elles sont gérées ici parce que Cloudflare Pages n'applique pas le fichier _redirects aux routes servies par une fonction.
+// Anciennes adresses : redirection permanente (301) vers la page actuelle la plus proche.
+// Déc. 2026 : Revendo passe de la rétention Shopify aux posts LinkedIn. Les anciennes pages déjà indexées
+// redirigent pour toujours, pour garder leur valeur et ne laisser aucun lien brisé.
+// Gérées ici parce que Cloudflare Pages n'applique pas le fichier _redirects aux routes servies par une fonction.
 const REDIRECTIONS = new Map([
-  ["/demande/", "/analyse-gratuite/"],
-  ["/audit-klaviyo-gratuit/", "/analyse-gratuite/"],
-  ["/en/request/", "/en/free-analysis/"],
-  ["/en/free-klaviyo-audit/", "/en/free-analysis/"],
+  ["/analyse-gratuite/", "/post-gratuit/"],
+  ["/demande/", "/post-gratuit/"],
+  ["/audit-klaviyo-gratuit/", "/post-gratuit/"],
+  ["/agence-klaviyo-quebec/", "/"],
+  ["/automatisations-klaviyo/", "/redaction-posts-linkedin/"],
+  ["/retention-shopify/", "/redaction-posts-linkedin/"],
+  ["/guides/taux-de-reachat-shopify/", "/redaction-posts-linkedin/"],
+  ["/guides/", "/"],
+  ["/comparatifs/klaviyo-vs-omnisend/", "/redaction-posts-linkedin/"],
+  ["/comparatifs/", "/"],
+  ["/en/free-analysis/", "/en/free-post/"],
+  ["/en/request/", "/en/free-post/"],
+  ["/en/free-klaviyo-audit/", "/en/free-post/"],
+  ["/en/klaviyo-agency/", "/en/"],
+  ["/en/klaviyo-flows/", "/en/linkedin-ghostwriting/"],
+  ["/en/shopify-retention/", "/en/linkedin-ghostwriting/"],
+  ["/en/guides/shopify-repeat-purchase-rate/", "/en/linkedin-ghostwriting/"],
+  ["/en/guides/", "/en/"],
+  ["/en/comparisons/klaviyo-vs-omnisend/", "/en/linkedin-ghostwriting/"],
+  ["/en/comparisons/", "/en/"],
 ]);
 
 const VERS_EN = new Map(PAIRES.map(([fr, en]) => [fr, en]));

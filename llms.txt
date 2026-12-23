@@ -1,55 +1,34 @@
 # Revendo
 
-> Revendo (revendo.ca) est une agence de rétention et de marketing par courriel (Klaviyo) pour les boutiques Shopify, fondée au Québec par Loïk Roy. Elle sert des marques au Canada et aux États-Unis, en français et en anglais. Revendo s'occupe uniquement de ce qui se passe après le premier achat : automatisations Klaviyo (flows), campagnes courriel et SMS, segmentation et réachat. Chaque mandat commence par une analyse gratuite de la boutique. Offre clé en main : installation des courriels de bienvenue, de rappel de rachat et de panier abandonné à 390 $, puis 290 $ par mois (1 infolettre, suivi, rapport le 5).
+> Revendo (revendo.ca) écrit et publie des posts LinkedIn pour les entrepreneurs du Québec qui vendent des services B2B, et gère leurs commentaires, leurs demandes de connexion et leurs messages privés. Service fondé au Québec par Loïk Roy, en français et en anglais. 5 posts par semaine écrits dans le ton du client et approuvés par lui, 597 $ par mois (CAD), au mois, sans contrat. Pour commencer : un post LinkedIn gratuit écrit pour la personne.
 
-> Revendo (revendo.ca) is a Klaviyo email marketing and customer retention agency for Shopify stores, founded in Quebec, Canada, by Loïk Roy. It serves brands in Canada and the United States, in English and French. Revendo focuses only on what happens after the first purchase: Klaviyo flows, email and SMS campaigns, segmentation and repeat purchases. Every engagement starts with a free store analysis. Done-for-you offer: welcome, reorder reminder and abandoned cart emails set up for $390, then $290/month (1 newsletter, monitoring, report on the 5th).
+> Revendo (revendo.ca) writes and publishes LinkedIn posts for Québec entrepreneurs who sell B2B services, and manages their comments, connection requests and direct messages. Founded in Québec by Loïk Roy, in English and French. 5 posts a week written in the client's voice and approved by them, $597 CAD a month, month to month, no contract. To start: a free LinkedIn post written for the person.
 
 ## Faits clés / Key facts
 
 - Nom / Name : Revendo
 - Site : https://revendo.ca/ (français) et https://revendo.ca/en/ (English)
-- Fondateur / Founder : Loïk Roy, qui fait chaque analyse lui-même
+- Fondateur / Founder : Loïk Roy, qui relit chaque post
 - Siège / Based in : Québec, Canada
-- Clientèle / Who it serves : boutiques Shopify du Canada et des États-Unis de 5 000 $ à 40 000 $ de ventes par mois, sans équipe marketing, qui vendent un produit qu'on rachète (soins de la peau, café et thé, suppléments, produits pour animaux, produits ménagers naturels, alimentation)
-- Services : automatisations Klaviyo (bienvenue, panier abandonné, navigation abandonnée, après l'achat, rappel de réachat, relance des clients endormis), campagnes courriel et SMS, segmentation, migration vers Klaviyo, mesure du taux de 2e commande dans Shopify
-- Langues / Languages : français et anglais (courriels rédigés dans les deux langues)
-- Prix / Pricing : installation 390 $, puis 290 $ par mois ; correctif ciblé dès 690 $ ; facturés en CAD au Canada et en USD aux États-Unis. L'analyse initiale est gratuite. 3 mois minimum, puis au mois, avec 30 jours d'avis pour arrêter.
-- Délais : réponse par courriel sous 24 h ouvrables, analyse livrée en vidéo d'ici 3 jours ouvrables, aucun appel obligatoire
-- Certifications : Klaviyo practitioner certificate et Certificat de délivrabilité (Klaviyo Académie), détenus par Loïk Roy. Revendo est membre du programme Shopify Partners. Revendo n'est pas un partenaire officiel de Klaviyo ni affilié à Klaviyo.
-- Conformité : LCAP (loi canadienne anti-pourriel), CAN-SPAM et consentement SMS aux États-Unis
-- Ce que Revendo ne fait pas / Not offered : publicité payante, création ou refonte de sites web
-- Contact : info@revendo.ca, ou le formulaire https://revendo.ca/analyse-gratuite/
-- Instagram : https://www.instagram.com/revendo.ca/
+- Clientèle / Who it serves : entrepreneurs et professionnels du Québec qui vendent des services de 2 000 $ ou plus à d'autres entreprises (coachs d'affaires, consultants, fondateurs d'agences, courtiers hypothécaires, comptables, avocats à leur compte)
+- Inclus / Included : 5 posts LinkedIn par semaine, approbation du client avant chaque publication, publication, réponses aux commentaires, tri des demandes de connexion, gestion des messages privés (les conversations d'affaires sont transmises au client)
+- Prix / Pricing : 597 $ par mois en dollars canadiens, tout compris, au mois, sans contrat. Prix de lancement, qui augmentera après les 3 premiers clients. Le post d'essai est gratuit.
+- Délais : réponse par courriel sous 24 h ouvrables, post gratuit envoyé d'ici 3 jours ouvrables, aucun appel obligatoire
+- Façon d'écrire / How posts are written : l'IA sert d'outil d'écriture ; chaque post est relu et ajusté par Loïk Roy, puis approuvé par le client
+- Garantie : 5 posts chaque semaine, sinon la semaine est remboursée
+- Ce que Revendo ne fait pas / Not offered : publicité payante, achat d'abonnés, création de sites web
+- Contact : info@revendo.ca, ou le formulaire https://revendo.ca/post-gratuit/
 - LinkedIn (Loïk Roy, fondateur) : https://www.linkedin.com/in/lo%C3%AFk-roy-772606452/
+- Instagram : https://www.instagram.com/revendo.ca/
 
-## Pages principales (français)
+## Pages (français)
 
-- [Accueil](https://revendo.ca/): agence de rétention Shopify et Klaviyo, approche, services, prix de départ et FAQ
-- [Agence Klaviyo au Québec](https://revendo.ca/agence-klaviyo-quebec/): ce que fait une agence Klaviyo, pourquoi une équipe québécoise, comment choisir
-- [Automatisations Klaviyo](https://revendo.ca/automatisations-klaviyo/): les 5 flows qui font revenir les clients Shopify
-- [Rétention client Shopify](https://revendo.ca/retention-shopify/): mesurer le taux de 2e commande et le délai de réachat
-- [Analyse gratuite](https://revendo.ca/analyse-gratuite/): ce que comprend l'analyse et comment la demander
+- [Accueil](https://revendo.ca/): rédaction de posts LinkedIn pour entrepreneurs au Québec, étapes, offre, prix et FAQ
+- [Rédaction de posts LinkedIn (ghostwriter LinkedIn)](https://revendo.ca/redaction-posts-linkedin/): ce qui est inclus, semaine type, sujets des posts, comparaison avec faire soi-même ou utiliser l'IA seul
+- [Post gratuit](https://revendo.ca/post-gratuit/): demander un post LinkedIn gratuit écrit pour vous
 
-## Guides et comparatifs (français)
+## Pages (English)
 
-- [Taux de réachat Shopify : comment le calculer](https://revendo.ca/guides/taux-de-reachat-shopify/): méthode, exemple chiffré et pièges à éviter
-- [Klaviyo vs Omnisend pour Shopify](https://revendo.ca/comparatifs/klaviyo-vs-omnisend/): comparatif factuel en 6 points
-
-## Main pages (English)
-
-- [Home](https://revendo.ca/en/): Shopify retention agency, approach, services, starting prices and FAQ
-- [Klaviyo agency for Shopify brands](https://revendo.ca/en/klaviyo-agency/): retention-only, bilingual Klaviyo agency based in Quebec
-- [Klaviyo flows](https://revendo.ca/en/klaviyo-flows/): the 5 flows that bring Shopify customers back
-- [Shopify customer retention](https://revendo.ca/en/shopify-retention/): measure your 2nd order rate and repurchase timing
-- [Free analysis](https://revendo.ca/en/free-analysis/): what the free store analysis includes and how to request it
-
-## Guides and comparisons (English)
-
-- [Shopify repeat purchase rate: how to calculate it](https://revendo.ca/en/guides/shopify-repeat-purchase-rate/): method, worked example and pitfalls
-- [Klaviyo vs Omnisend for Shopify](https://revendo.ca/en/comparisons/klaviyo-vs-omnisend/): a factual comparison in 6 points
-
-## Optional
-
-- [Politique de confidentialité](https://revendo.ca/confidentialite/)
-- [Privacy policy](https://revendo.ca/en/privacy/)
-- [Sitemap](https://revendo.ca/sitemap.xml)
+- [Home](https://revendo.ca/en/): LinkedIn ghostwriting for Québec entrepreneurs, steps, offer, pricing and FAQ
+- [LinkedIn ghostwriting](https://revendo.ca/en/linkedin-ghostwriting/): what's included, a typical week, post topics, compared with doing it yourself or using AI alone
+- [Free post](https://revendo.ca/en/free-post/): request a free LinkedIn post written for you
